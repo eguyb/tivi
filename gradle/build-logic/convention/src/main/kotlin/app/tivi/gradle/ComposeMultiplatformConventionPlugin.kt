@@ -20,10 +20,6 @@ class ComposeMultiplatformConventionPlugin : Plugin<Project> {
 
 fun Project.configureCompose() {
   composeCompiler {
-    // Enable 'strong skipping'
-    // https://medium.com/androiddevelopers/jetpack-compose-strong-skipping-mode-explained-cbdb2aa4b900
-    enableStrongSkippingMode.set(true)
-
     // Needed for Layout Inspector to be able to see all of the nodes in the component tree:
     //https://issuetracker.google.com/issues/338842143
     includeSourceInformation.set(true)
@@ -34,7 +30,7 @@ fun Project.configureCompose() {
       metricsDestination.set(composeReports)
     }
 
-    stabilityConfigurationFile.set(rootProject.file("compose-stability.conf"))
+    stabilityConfigurationFiles.add(rootProject.layout.projectDirectory.file("compose-stability.conf"))
   }
 
   // Workaround for:
