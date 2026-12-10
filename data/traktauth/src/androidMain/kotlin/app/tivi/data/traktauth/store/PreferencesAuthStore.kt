@@ -8,12 +8,14 @@ import androidx.core.content.edit
 import app.tivi.data.traktauth.AppAuthAuthStateWrapper
 import app.tivi.data.traktauth.AuthState
 import me.tatarka.inject.annotations.Inject
+import me.tatarka.inject.annotations.Qualifier
 
-typealias AuthSharedPreferences = SharedPreferences
+@Qualifier
+annotation class AuthSharedPreferences
 
 @Inject
 class PreferencesAuthStore(
-  private val authPrefs: Lazy<AuthSharedPreferences>,
+  @AuthSharedPreferences private val authPrefs: Lazy<SharedPreferences>,
 ) : AuthStore {
   override suspend fun get(): AuthState? {
     return authPrefs.value

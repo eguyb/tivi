@@ -25,8 +25,8 @@ import org.mobilenativefoundation.store.store5.Validator
 @ApplicationScope
 @Inject
 class RelatedShowsStore(
-  traktDataSource: TraktRelatedShowsDataSource,
-  tmdbDataSource: TmdbRelatedShowsDataSource,
+  @TraktRelatedShowsDataSource traktDataSource: RelatedShowsDataSource,
+  @TmdbRelatedShowsDataSource tmdbDataSource: RelatedShowsDataSource,
   relatedShowsDao: RelatedShowsDao,
   showDao: TiviShowDao,
   lastRequestStore: RelatedShowsLastRequestStore,

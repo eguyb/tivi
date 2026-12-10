@@ -4,15 +4,17 @@
 package app.tivi.inject
 
 import app.tivi.home.TiviUiViewController
-import me.tatarka.inject.annotations.Component
+import dev.zacsweers.metro.GraphExtension
 import me.tatarka.inject.annotations.Provides
 import platform.UIKit.UIViewController
 
 @ActivityScope
-@Component
-abstract class HomeUiControllerComponent(
-  @Component val applicationComponent: IosApplicationComponent,
-) : QaUiComponent {
+@GraphExtension
+abstract class HomeUiControllerComponent : QaUiComponent {
+  @GraphExtension.Factory
+  fun interface Factory {
+    fun create(): HomeUiControllerComponent
+  }
 
   abstract val uiViewControllerFactory: () -> UIViewController
 
@@ -20,5 +22,7 @@ abstract class HomeUiControllerComponent(
   @ActivityScope
   fun uiViewController(bind: TiviUiViewController): UIViewController = bind()
 
-  companion object
+  companion object {
+    fun create(applicationComponent: IosApplicationComponent): HomeUiControllerComponent = applicationComponent.homeUiControllerComponentFactory.create()
+  }
 }

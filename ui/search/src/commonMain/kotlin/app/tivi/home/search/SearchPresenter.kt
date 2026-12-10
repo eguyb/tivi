@@ -24,6 +24,8 @@ import com.slack.circuit.runtime.CircuitContext
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.delay
@@ -32,7 +34,7 @@ import me.tatarka.inject.annotations.Inject
 
 @Inject
 class SearchUiPresenterFactory(
-  private val presenterFactory: (Navigator) -> SearchPresenter,
+  private val presenterFactory: SearchPresenter.Factory,
 ) : Presenter.Factory {
   override fun create(
     screen: Screen,
@@ -44,7 +46,7 @@ class SearchUiPresenterFactory(
   }
 }
 
-@Inject
+@AssistedInject
 class SearchPresenter(
   @Assisted private val navigator: Navigator,
   private val searchShows: Lazy<SearchShows>,
@@ -95,5 +97,10 @@ class SearchPresenter(
       message = message,
       eventSink = wrapEventSink(eventSink),
     )
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(navigator: Navigator): SearchPresenter
   }
 }

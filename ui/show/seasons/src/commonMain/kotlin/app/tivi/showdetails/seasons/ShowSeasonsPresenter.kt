@@ -24,13 +24,15 @@ import com.slack.circuit.runtime.CircuitContext
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import kotlinx.coroutines.CoroutineScope
 import me.tatarka.inject.annotations.Assisted
 import me.tatarka.inject.annotations.Inject
 
 @Inject
 class ShowSeasonsUiPresenterFactory(
-  private val presenterFactory: (ShowSeasonsScreen, Navigator) -> ShowSeasonsPresenter,
+  private val presenterFactory: ShowSeasonsPresenter.Factory,
 ) : Presenter.Factory {
   override fun create(
     screen: Screen,
@@ -42,7 +44,7 @@ class ShowSeasonsUiPresenterFactory(
   }
 }
 
-@Inject
+@AssistedInject
 class ShowSeasonsPresenter(
   @Assisted private val screen: ShowSeasonsScreen,
   @Assisted private val navigator: Navigator,
@@ -99,5 +101,10 @@ class ShowSeasonsPresenter(
       initialSeasonId = screen.selectedSeasonId,
       eventSink = wrapEventSink(eventSink),
     )
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(screen: ShowSeasonsScreen, navigator: Navigator): ShowSeasonsPresenter
   }
 }

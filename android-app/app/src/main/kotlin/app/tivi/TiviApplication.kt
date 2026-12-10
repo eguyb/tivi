@@ -14,7 +14,6 @@ import app.tivi.core.notifications.PendingNotificationStore
 import app.tivi.core.notifications.PendingNotificationsStoreProvider
 import app.tivi.extensions.unsafeLazy
 import app.tivi.inject.AndroidApplicationComponent
-import app.tivi.inject.create
 
 class TiviApplication :
   Application(),

@@ -18,7 +18,7 @@ class TmdbRelatedShowsDataSourceImpl(
   private val tmdbIdMapper: ShowIdToTmdbIdMapper,
   private val tmdb: Tmdb3,
   showMapper: TmdbShowToTiviShow,
-) : TmdbRelatedShowsDataSource {
+) : RelatedShowsDataSource {
 
   private val entryMapper = IndexedMapper<TmdbShow, RelatedShowEntry> { index, _ ->
     RelatedShowEntry(showId = 0, otherShowId = 0, orderIndex = index)

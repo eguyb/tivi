@@ -5,6 +5,7 @@ package app.tivi.inject
 
 import android.app.Application
 import com.chuckerteam.chucker.api.ChuckerInterceptor
+import dev.zacsweers.metro.DependencyGraph
 import me.tatarka.inject.annotations.Component
 import me.tatarka.inject.annotations.IntoSet
 import me.tatarka.inject.annotations.Provides
@@ -13,10 +14,17 @@ import okhttp3.logging.HttpLoggingInterceptor
 
 @Component
 @ApplicationScope
-abstract class AndroidApplicationComponent(
-  @get:Provides val application: Application,
-) : SharedApplicationComponent,
+abstract class AndroidApplicationComponent :
+  SharedApplicationComponent,
   QaApplicationComponent {
+  abstract val androidActivityComponentFactory: AndroidActivityComponent.Factory
+
+  abstract val application: Application
+
+  @DependencyGraph.Factory
+  fun interface Factory {
+    fun create(@dev.zacsweers.metro.Provides application: Application): AndroidApplicationComponent
+  }
 
   @ApplicationScope
   @IntoSet

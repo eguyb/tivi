@@ -19,46 +19,46 @@ import platform.Foundation.NSURL
 import platform.SafariServices.SFSafariViewController
 import platform.UIKit.UIViewController
 
-typealias TiviUiViewController = () -> UIViewController
-
 private const val ENABLE_A11Y_LOGGING = false
 
-@OptIn(ExperimentalComposeApi::class)
 @Inject
-@Suppress("ktlint:standard:function-naming")
-fun TiviUiViewController(
-  tiviContent: TiviContent,
-  applicationInfo: ApplicationInfo,
-): UIViewController = ComposeUIViewController(
-  configure = {
-    val a11yLogger = if (ENABLE_A11Y_LOGGING) {
-      object : AccessibilityDebugLogger {
-        override fun log(message: Any?) {
-          Logger.d { "AccessibilityDebugLogger: $message" }
-        }
-      }
-    } else {
-      null
-    }
-
-    accessibilitySyncOptions = when {
-      applicationInfo.debugBuild -> AccessibilitySyncOptions.Always(a11yLogger)
-      else -> AccessibilitySyncOptions.WhenRequiredByAccessibilityServices(a11yLogger)
-    }
-  },
+class TiviUiViewController(
+  private val tiviContent: TiviContent,
+  private val applicationInfo: ApplicationInfo,
 ) {
-  val backstack = rememberSaveableBackStack(listOf(DiscoverScreen))
-  val navigator = rememberCircuitNavigator(backstack, onRootPop = { /* no-op */ })
-  val uiViewController = LocalUIViewController.current
+  @OptIn(ExperimentalComposeApi::class)
+  @Suppress("ktlint:standard:function-naming")
+  operator fun invoke(): UIViewController = ComposeUIViewController(
+    configure = {
+      val a11yLogger = if (ENABLE_A11Y_LOGGING) {
+        object : AccessibilityDebugLogger {
+          override fun log(message: Any?) {
+            Logger.d { "AccessibilityDebugLogger: $message" }
+          }
+        }
+      } else {
+        null
+      }
 
-  tiviContent.Content(
-    backstack = backstack,
-    navigator = navigator,
-    onOpenUrl = { url ->
-      val safari = SFSafariViewController(NSURL(string = url))
-      uiViewController.presentViewController(safari, animated = true, completion = null)
-      true
+      accessibilitySyncOptions = when {
+        applicationInfo.debugBuild -> AccessibilitySyncOptions.Always(a11yLogger)
+        else -> AccessibilitySyncOptions.WhenRequiredByAccessibilityServices(a11yLogger)
+      }
     },
-    modifier = Modifier,
-  )
+  ) {
+    val backstack = rememberSaveableBackStack(listOf(DiscoverScreen))
+    val navigator = rememberCircuitNavigator(backstack, onRootPop = { /* no-op */ })
+    val uiViewController = LocalUIViewController.current
+
+    tiviContent.Content(
+      backstack = backstack,
+      navigator = navigator,
+      onOpenUrl = { url ->
+        val safari = SFSafariViewController(NSURL(string = url))
+        uiViewController.presentViewController(safari, animated = true, completion = null)
+        true
+      },
+      modifier = Modifier,
+    )
+  }
 }

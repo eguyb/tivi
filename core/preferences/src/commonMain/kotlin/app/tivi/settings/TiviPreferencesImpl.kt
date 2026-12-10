@@ -11,6 +11,7 @@ import com.russhwolf.settings.ObservableSettings
 import com.russhwolf.settings.coroutines.toFlowSettings
 import com.russhwolf.settings.set
 import kotlin.time.Duration.Companion.seconds
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -25,7 +26,7 @@ import me.tatarka.inject.annotations.Inject
 @Inject
 class TiviPreferencesImpl(
   settings: Lazy<ObservableSettings>,
-  private val coroutineScope: ApplicationCoroutineScope,
+  @ApplicationCoroutineScope private val coroutineScope: CoroutineScope,
   private val dispatchers: AppCoroutineDispatchers,
 ) : TiviPreferences {
   private val settings: ObservableSettings by settings

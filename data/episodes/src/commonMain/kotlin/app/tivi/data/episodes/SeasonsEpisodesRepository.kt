@@ -10,7 +10,9 @@ import app.tivi.data.daos.EpisodesDao
 import app.tivi.data.daos.SeasonsDao
 import app.tivi.data.daos.TiviShowDao
 import app.tivi.data.db.DatabaseTransactionRunner
+import app.tivi.data.episodes.datasource.EpisodeDataSource
 import app.tivi.data.episodes.datasource.EpisodeWatchesDataSource
+import app.tivi.data.episodes.datasource.SeasonsEpisodesDataSource
 import app.tivi.data.models.ActionDate
 import app.tivi.data.models.Episode
 import app.tivi.data.models.EpisodeWatchEntry
@@ -47,10 +49,10 @@ class SeasonsEpisodesRepository(
   private val episodesDao: EpisodesDao,
   private val showDao: TiviShowDao,
   private val showSeasonsLastRequestStore: ShowSeasonsLastRequestStore,
-  private val tmdbSeasonsDataSource: TmdbSeasonsEpisodesDataSource,
-  private val traktSeasonsDataSource: TraktSeasonsEpisodesDataSource,
-  private val traktEpisodeDataSource: TraktEpisodeDataSource,
-  private val tmdbEpisodeDataSource: TmdbEpisodeDataSource,
+  @TmdbSeasonsEpisodesDataSource private val tmdbSeasonsDataSource: SeasonsEpisodesDataSource,
+  @TraktSeasonsEpisodesDataSource private val traktSeasonsDataSource: SeasonsEpisodesDataSource,
+  @TraktEpisodeDataSource private val traktEpisodeDataSource: EpisodeDataSource,
+  @TmdbEpisodeDataSource private val tmdbEpisodeDataSource: EpisodeDataSource,
   private val traktEpisodeWatchesDataSource: EpisodeWatchesDataSource,
   private val traktAuthRepository: TraktAuthRepository,
 ) {

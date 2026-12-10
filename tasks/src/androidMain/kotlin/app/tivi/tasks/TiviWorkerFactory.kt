@@ -11,8 +11,8 @@ import me.tatarka.inject.annotations.Inject
 
 @Inject
 class TiviWorkerFactory(
-  private val syncLibraryShows: (Context, WorkerParameters) -> SyncLibraryShowsWorker,
-  private val scheduleEpisodeNotifications: (Context, WorkerParameters) -> ScheduleEpisodeNotificationsWorker,
+  private val syncLibraryShows: SyncLibraryShowsWorker.Factory,
+  private val scheduleEpisodeNotifications: ScheduleEpisodeNotificationsWorker.Factory,
 ) : WorkerFactory() {
   override fun createWorker(
     appContext: Context,

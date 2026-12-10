@@ -87,6 +87,7 @@ class KotlinMultiplatformConventionPlugin : Plugin<Project> {
 
       configureSpotless()
       configureKotlin()
+      configureMetro()
 
       if (path == ":shared:qa" || path == ":shared:prod") {
         configureLicensee()

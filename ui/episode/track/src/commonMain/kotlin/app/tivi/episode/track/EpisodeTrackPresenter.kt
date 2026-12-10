@@ -25,6 +25,8 @@ import com.slack.circuit.runtime.CircuitContext
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.datetime.Clock
 import kotlinx.datetime.LocalDateTime
@@ -36,7 +38,7 @@ import me.tatarka.inject.annotations.Inject
 
 @Inject
 class EpisodeTrackUiPresenterFactory(
-  private val presenterFactory: (EpisodeTrackScreen, Navigator) -> EpisodeTrackPresenter,
+  private val presenterFactory: EpisodeTrackPresenter.Factory,
 ) : Presenter.Factory {
   override fun create(
     screen: Screen,
@@ -48,7 +50,7 @@ class EpisodeTrackUiPresenterFactory(
   }
 }
 
-@Inject
+@AssistedInject
 class EpisodeTrackPresenter(
   @Assisted private val screen: EpisodeTrackScreen,
   @Assisted private val navigator: Navigator,
@@ -158,5 +160,10 @@ class EpisodeTrackPresenter(
       canSubmit = !submitting,
       eventSink = wrapEventSink(eventSink),
     )
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(screen: EpisodeTrackScreen, navigator: Navigator): EpisodeTrackPresenter
   }
 }

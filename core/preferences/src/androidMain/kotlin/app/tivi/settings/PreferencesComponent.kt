@@ -12,19 +12,22 @@ import app.tivi.inject.ApplicationScope
 import com.russhwolf.settings.ObservableSettings
 import com.russhwolf.settings.SharedPreferencesSettings
 import me.tatarka.inject.annotations.Provides
+import me.tatarka.inject.annotations.Qualifier
 
 actual interface PreferencesPlatformComponent {
   @ApplicationScope
   @Provides
-  fun provideSettings(delegate: AppSharedPreferences): ObservableSettings {
+  fun provideSettings(@AppSharedPreferences delegate: SharedPreferences): ObservableSettings {
     return SharedPreferencesSettings(delegate)
   }
 
+  @AppSharedPreferences
   @ApplicationScope
   @Provides
   fun provideAppPreferences(
     context: Application,
-  ): AppSharedPreferences = PreferenceManager.getDefaultSharedPreferences(context)
+  ): SharedPreferences = PreferenceManager.getDefaultSharedPreferences(context)
 }
 
-typealias AppSharedPreferences = SharedPreferences
+@Qualifier
+annotation class AppSharedPreferences

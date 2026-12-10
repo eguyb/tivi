@@ -7,13 +7,14 @@ import app.tivi.appinitializers.AppInitializer
 import app.tivi.inject.ApplicationCoroutineScope
 import app.tivi.settings.TiviPreferences
 import app.tivi.util.launchOrThrow
+import kotlinx.coroutines.CoroutineScope
 import me.tatarka.inject.annotations.Inject
 
 @Inject
 class TasksInitializer(
   tasks: Lazy<Tasks>,
   preferences: Lazy<TiviPreferences>,
-  private val coroutineScope: ApplicationCoroutineScope,
+  @ApplicationCoroutineScope private val coroutineScope: CoroutineScope,
 ) : AppInitializer {
   private val tasks by tasks
   private val preferences by preferences

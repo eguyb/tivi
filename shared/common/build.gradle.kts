@@ -2,13 +2,10 @@
 // SPDX-License-Identifier: Apache-2.0
 
 
-import app.tivi.gradle.addKspDependencyForAllTargets
-
 plugins {
   id("app.tivi.android.library")
   id("app.tivi.kotlin.multiplatform")
   id("app.tivi.compose")
-  alias(libs.plugins.ksp)
 }
 
 kotlin {
@@ -63,9 +60,3 @@ kotlin {
 android {
   namespace = "app.tivi.shared.common"
 }
-
-ksp {
-  arg("me.tatarka.inject.generateCompanionExtensions", "true")
-}
-
-addKspDependencyForAllTargets(libs.kotlininject.compiler)

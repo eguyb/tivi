@@ -26,13 +26,15 @@ import com.slack.circuit.runtime.CircuitContext
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import kotlinx.coroutines.CoroutineScope
 import me.tatarka.inject.annotations.Assisted
 import me.tatarka.inject.annotations.Inject
 
 @Inject
 class SettingsUiPresenterFactory(
-  private val presenterFactory: (Navigator) -> SettingsPresenter,
+  private val presenterFactory: SettingsPresenter.Factory,
 ) : Presenter.Factory {
   override fun create(
     screen: Screen,
@@ -44,7 +46,7 @@ class SettingsUiPresenterFactory(
   }
 }
 
-@Inject
+@AssistedInject
 class SettingsPresenter(
   @Assisted private val navigator: Navigator,
   preferences: Lazy<TiviPreferences>,
@@ -150,5 +152,10 @@ class SettingsPresenter(
       showDeleteAccount = authState == TraktAuthState.LOGGED_IN,
       eventSink = wrapEventSink(eventSink),
     )
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(navigator: Navigator): SettingsPresenter
   }
 }

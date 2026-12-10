@@ -5,20 +5,26 @@ package app.tivi.data.relatedshows
 
 import app.tivi.inject.ApplicationScope
 import me.tatarka.inject.annotations.Provides
+import me.tatarka.inject.annotations.Qualifier
 
 interface RelatedShowsBinds {
+  @TmdbRelatedShowsDataSource
   @ApplicationScope
   @Provides
   fun provideTmdbRelatedShowsDataSource(
     bind: TmdbRelatedShowsDataSourceImpl,
-  ): TmdbRelatedShowsDataSource = bind
+  ): RelatedShowsDataSource = bind
 
+  @TraktRelatedShowsDataSource
   @ApplicationScope
   @Provides
   fun provideTraktRelatedShowsDataSource(
     bind: TraktRelatedShowsDataSourceImpl,
-  ): TraktRelatedShowsDataSource = bind
+  ): RelatedShowsDataSource = bind
 }
 
-typealias TmdbRelatedShowsDataSource = RelatedShowsDataSource
-typealias TraktRelatedShowsDataSource = RelatedShowsDataSource
+@Qualifier
+annotation class TmdbRelatedShowsDataSource
+
+@Qualifier
+annotation class TraktRelatedShowsDataSource

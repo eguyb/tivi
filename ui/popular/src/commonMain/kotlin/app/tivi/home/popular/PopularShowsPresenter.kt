@@ -17,13 +17,15 @@ import com.slack.circuit.runtime.CircuitContext
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import kotlinx.coroutines.CoroutineScope
 import me.tatarka.inject.annotations.Assisted
 import me.tatarka.inject.annotations.Inject
 
 @Inject
 class PopularShowsUiPresenterFactory(
-  private val presenterFactory: (Navigator) -> PopularShowsPresenter,
+  private val presenterFactory: PopularShowsPresenter.Factory,
 ) : Presenter.Factory {
   override fun create(
     screen: Screen,
@@ -35,7 +37,7 @@ class PopularShowsUiPresenterFactory(
   }
 }
 
-@Inject
+@AssistedInject
 class PopularShowsPresenter(
   @Assisted private val navigator: Navigator,
   private val pagingInteractor: Lazy<ObservePagedPopularShows>,
@@ -76,5 +78,10 @@ class PopularShowsPresenter(
       pageSize = 60,
       initialLoadSize = 60,
     )
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(navigator: Navigator): PopularShowsPresenter
   }
 }

@@ -3,13 +3,17 @@
 
 package app.tivi.inject
 
-import me.tatarka.inject.annotations.Component
+import dev.zacsweers.metro.GraphExtension
 
 @ActivityScope
-@Component
-abstract class WindowComponent(
-  @Component val applicationComponent: DesktopApplicationComponent,
-) : QaUiComponent {
+@GraphExtension
+abstract class WindowComponent : QaUiComponent {
+  @GraphExtension.Factory
+  fun interface Factory {
+    fun create(): WindowComponent
+  }
 
-  companion object
+  companion object {
+    fun create(applicationComponent: DesktopApplicationComponent): WindowComponent = applicationComponent.windowComponentFactory.create()
+  }
 }

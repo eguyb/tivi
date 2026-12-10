@@ -85,9 +85,10 @@ interface SharedApplicationComponent :
     main = Dispatchers.Main,
   )
 
+  @ApplicationCoroutineScope
   @ApplicationScope
   @Provides
   fun provideApplicationCoroutineScope(
     dispatchers: AppCoroutineDispatchers,
-  ): ApplicationCoroutineScope = CoroutineScope(dispatchers.main + SupervisorJob())
+  ): CoroutineScope = CoroutineScope(dispatchers.main + SupervisorJob())
 }

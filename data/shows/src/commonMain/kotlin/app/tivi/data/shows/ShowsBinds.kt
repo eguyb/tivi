@@ -5,16 +5,22 @@ package app.tivi.data.shows
 
 import app.tivi.inject.ApplicationScope
 import me.tatarka.inject.annotations.Provides
+import me.tatarka.inject.annotations.Qualifier
 
 interface ShowsBinds {
+  @TraktShowDataSource
   @ApplicationScope
   @Provides
-  fun bindTraktShowDataSource(bind: TraktShowDataSourceImpl): TraktShowDataSource = bind
+  fun bindTraktShowDataSource(bind: TraktShowDataSourceImpl): ShowDataSource = bind
 
+  @TmdbShowDataSource
   @ApplicationScope
   @Provides
-  fun bindTmdbShowDataSource(bind: TmdbShowDataSourceImpl): TmdbShowDataSource = bind
+  fun bindTmdbShowDataSource(bind: TmdbShowDataSourceImpl): ShowDataSource = bind
 }
 
-typealias TmdbShowDataSource = ShowDataSource
-typealias TraktShowDataSource = ShowDataSource
+@Qualifier
+annotation class TmdbShowDataSource
+
+@Qualifier
+annotation class TraktShowDataSource

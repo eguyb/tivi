@@ -17,13 +17,15 @@ import com.slack.circuit.runtime.CircuitContext
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import kotlinx.coroutines.CoroutineScope
 import me.tatarka.inject.annotations.Assisted
 import me.tatarka.inject.annotations.Inject
 
 @Inject
 class DevSettingsUiPresenterFactory(
-  private val presenterFactory: (Navigator) -> DevSettingsPresenter,
+  private val presenterFactory: DevSettingsPresenter.Factory,
 ) : Presenter.Factory {
   override fun create(
     screen: Screen,
@@ -35,7 +37,7 @@ class DevSettingsUiPresenterFactory(
   }
 }
 
-@Inject
+@AssistedInject
 class DevSettingsPresenter(
   @Assisted private val navigator: Navigator,
   private val preferences: Lazy<TiviPreferences>,
@@ -60,5 +62,10 @@ class DevSettingsPresenter(
       hideArtwork = hideArtwork,
       eventSink = wrapEventSink(eventSink),
     )
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(navigator: Navigator): DevSettingsPresenter
   }
 }

@@ -14,6 +14,8 @@ import com.slack.circuit.runtime.CircuitContext
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.map
 import me.tatarka.inject.annotations.Assisted
@@ -21,7 +23,7 @@ import me.tatarka.inject.annotations.Inject
 
 @Inject
 class DevLogUiPresenterFactory(
-  private val presenterFactory: (Navigator) -> DevLogPresenter,
+  private val presenterFactory: DevLogPresenter.Factory,
 ) : Presenter.Factory {
   override fun create(
     screen: Screen,
@@ -33,7 +35,7 @@ class DevLogUiPresenterFactory(
   }
 }
 
-@Inject
+@AssistedInject
 class DevLogPresenter(
   @Assisted private val navigator: Navigator,
 ) : Presenter<DevLogUiState> {
@@ -54,5 +56,10 @@ class DevLogPresenter(
       logs = logs,
       eventSink = wrapEventSink(eventSink),
     )
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(navigator: Navigator): DevLogPresenter
   }
 }

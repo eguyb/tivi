@@ -8,13 +8,14 @@ import app.tivi.appinitializers.AppInitializer
 import app.tivi.inject.ApplicationCoroutineScope
 import app.tivi.util.AppCoroutineDispatchers
 import app.tivi.util.launchOrThrow
+import kotlinx.coroutines.CoroutineScope
 import me.tatarka.inject.annotations.Inject
 import okio.FileSystem
 import okio.Path.Companion.toPath
 
 @Inject
 class ImageLoaderCleanupInitializer(
-  private val scope: ApplicationCoroutineScope,
+  @ApplicationCoroutineScope private val scope: CoroutineScope,
   private val dispatchers: AppCoroutineDispatchers,
   private val applicationInfo: ApplicationInfo,
   private val fileSystem: Lazy<FileSystem>,

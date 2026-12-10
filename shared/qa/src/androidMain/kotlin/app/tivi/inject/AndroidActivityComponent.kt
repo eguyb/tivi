@@ -4,16 +4,20 @@
 package app.tivi.inject
 
 import android.app.Activity
-import me.tatarka.inject.annotations.Component
+import dev.zacsweers.metro.GraphExtension
 import me.tatarka.inject.annotations.Provides
 
 @ActivityScope
-@Component
-abstract class AndroidActivityComponent(
-  @get:Provides override val activity: Activity,
-  @Component val applicationComponent: AndroidApplicationComponent,
-) : SharedActivityComponent,
+@GraphExtension
+abstract class AndroidActivityComponent :
+  SharedActivityComponent,
   QaUiComponent {
+  @GraphExtension.Factory
+  fun interface Factory {
+    fun create(@dev.zacsweers.metro.Provides activity: Activity): AndroidActivityComponent
+  }
 
-  companion object
+  companion object {
+    fun create(activity: Activity, applicationComponent: AndroidApplicationComponent): AndroidActivityComponent = applicationComponent.androidActivityComponentFactory.create(activity)
+  }
 }

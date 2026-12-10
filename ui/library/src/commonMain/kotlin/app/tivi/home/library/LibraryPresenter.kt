@@ -38,6 +38,8 @@ import com.slack.circuit.runtime.CircuitContext
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.filter
 import me.tatarka.inject.annotations.Assisted
@@ -45,7 +47,7 @@ import me.tatarka.inject.annotations.Inject
 
 @Inject
 class LibraryUiPresenterFactory(
-  private val presenterFactory: (Navigator) -> LibraryPresenter,
+  private val presenterFactory: LibraryPresenter.Factory,
 ) : Presenter.Factory {
   override fun create(
     screen: Screen,
@@ -57,7 +59,7 @@ class LibraryUiPresenterFactory(
   }
 }
 
-@Inject
+@AssistedInject
 class LibraryPresenter(
   @Assisted private val navigator: Navigator,
   private val updateLibraryShows: Lazy<UpdateLibraryShows>,
@@ -173,5 +175,10 @@ class LibraryPresenter(
       SortOption.LAST_WATCHED,
       SortOption.ALPHABETICAL,
     )
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(navigator: Navigator): LibraryPresenter
   }
 }

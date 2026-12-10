@@ -38,6 +38,8 @@ import com.slack.circuit.runtime.CircuitContext
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.combine
 import me.tatarka.inject.annotations.Assisted
@@ -45,7 +47,7 @@ import me.tatarka.inject.annotations.Inject
 
 @Inject
 class ShowDetailsUiPresenterFactory(
-  private val presenterFactory: (ShowDetailsScreen, Navigator) -> ShowDetailsPresenter,
+  private val presenterFactory: ShowDetailsPresenter.Factory,
 ) : Presenter.Factory {
   override fun create(
     screen: Screen,
@@ -57,7 +59,7 @@ class ShowDetailsUiPresenterFactory(
   }
 }
 
-@Inject
+@AssistedInject
 class ShowDetailsPresenter(
   @Assisted private val screen: ShowDetailsScreen,
   @Assisted private val navigator: Navigator,
@@ -242,5 +244,10 @@ class ShowDetailsPresenter(
       message = message,
       eventSink = wrapEventSink(eventSink),
     )
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(screen: ShowDetailsScreen, navigator: Navigator): ShowDetailsPresenter
   }
 }

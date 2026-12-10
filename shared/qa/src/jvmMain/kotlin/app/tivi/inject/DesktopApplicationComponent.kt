@@ -3,6 +3,7 @@
 
 package app.tivi.inject
 
+import dev.zacsweers.metro.DependencyGraph
 import me.tatarka.inject.annotations.Component
 
 @Component
@@ -10,6 +11,12 @@ import me.tatarka.inject.annotations.Component
 abstract class DesktopApplicationComponent :
   SharedApplicationComponent,
   QaApplicationComponent {
+  @DependencyGraph.Factory
+  fun interface Factory {
+    fun create(): DesktopApplicationComponent
+  }
+
+  abstract val windowComponentFactory: WindowComponent.Factory
 
   companion object
 }

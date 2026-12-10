@@ -8,10 +8,11 @@ import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
 import app.tivi.domain.interactors.ScheduleEpisodeNotifications
 import co.touchlab.kermit.Logger
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import me.tatarka.inject.annotations.Assisted
-import me.tatarka.inject.annotations.Inject
 
-@Inject
+@AssistedInject
 class ScheduleEpisodeNotificationsWorker(
   @Assisted context: Context,
   @Assisted params: WorkerParameters,
@@ -34,5 +35,10 @@ class ScheduleEpisodeNotificationsWorker(
       result.isSuccess -> Result.success()
       else -> Result.failure()
     }
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(context: Context, params: WorkerParameters): ScheduleEpisodeNotificationsWorker
   }
 }

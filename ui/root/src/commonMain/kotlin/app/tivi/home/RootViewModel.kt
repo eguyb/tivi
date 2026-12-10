@@ -10,6 +10,8 @@ import app.tivi.domain.invoke
 import app.tivi.domain.observers.ObserveTraktAuthState
 import app.tivi.util.cancellableRunCatching
 import app.tivi.util.launchOrThrow
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import io.ktor.client.plugins.ResponseException
 import io.ktor.http.HttpStatusCode
 import kotlin.time.Duration.Companion.milliseconds
@@ -19,10 +21,9 @@ import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.debounce
 import kotlinx.coroutines.flow.filter
 import me.tatarka.inject.annotations.Assisted
-import me.tatarka.inject.annotations.Inject
 
 @OptIn(FlowPreview::class)
-@Inject
+@AssistedInject
 class RootViewModel(
   @Assisted private val coroutineScope: CoroutineScope,
   observeTraktAuthState: Lazy<ObserveTraktAuthState>,
@@ -55,5 +56,10 @@ class RootViewModel(
 
   fun clear() {
     coroutineScope.cancel()
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(coroutineScope: CoroutineScope): RootViewModel
   }
 }

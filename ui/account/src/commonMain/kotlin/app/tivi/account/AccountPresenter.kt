@@ -21,13 +21,15 @@ import com.slack.circuit.runtime.CircuitContext
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import kotlinx.coroutines.CoroutineScope
 import me.tatarka.inject.annotations.Assisted
 import me.tatarka.inject.annotations.Inject
 
 @Inject
 class AccountUiPresenterFactory(
-  private val presenterFactory: (Navigator) -> AccountPresenter,
+  private val presenterFactory: AccountPresenter.Factory,
 ) : Presenter.Factory {
   override fun create(screen: Screen, navigator: Navigator, context: CircuitContext): Presenter<*>? {
     return when (screen) {
@@ -37,7 +39,7 @@ class AccountUiPresenterFactory(
   }
 }
 
-@Inject
+@AssistedInject
 class AccountPresenter(
   @Assisted private val navigator: Navigator,
   private val loginTrakt: Lazy<LoginTrakt>,
@@ -73,5 +75,10 @@ class AccountPresenter(
       authState = authState,
       eventSink = wrapEventSink(eventSink),
     )
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(navigator: Navigator): AccountPresenter
   }
 }

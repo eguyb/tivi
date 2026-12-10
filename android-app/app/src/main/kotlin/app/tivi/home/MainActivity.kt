@@ -27,7 +27,6 @@ import app.tivi.TiviApplication
 import app.tivi.core.permissions.bind
 import app.tivi.inject.AndroidActivityComponent
 import app.tivi.inject.AndroidApplicationComponent
-import app.tivi.inject.create
 import app.tivi.navigation.DeepLinker
 import app.tivi.screens.DiscoverScreen
 import app.tivi.settings.TiviPreferences

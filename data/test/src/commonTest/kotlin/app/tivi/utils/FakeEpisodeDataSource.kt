@@ -3,10 +3,10 @@
 
 package app.tivi.utils
 
-import app.tivi.data.episodes.TraktEpisodeDataSource
+import app.tivi.data.episodes.datasource.EpisodeDataSource
 import app.tivi.data.models.Episode
 
-class FakeEpisodeDataSource : TraktEpisodeDataSource {
+class FakeEpisodeDataSource : EpisodeDataSource {
   var result = Result.success(Episode.EMPTY)
 
   override suspend fun getEpisode(showId: Long, seasonNumber: Int, episodeNumber: Int): Episode {

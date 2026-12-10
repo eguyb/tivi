@@ -25,8 +25,8 @@ import org.mobilenativefoundation.store.store5.Validator
 class ShowStore(
   showDao: TiviShowDao,
   lastRequestStore: ShowLastRequestStore,
-  traktDataSource: TraktShowDataSource,
-  tmdbDataSource: TmdbShowDataSource,
+  @TraktShowDataSource traktDataSource: ShowDataSource,
+  @TmdbShowDataSource tmdbDataSource: ShowDataSource,
   transactionRunner: DatabaseTransactionRunner,
   dispatchers: AppCoroutineDispatchers,
 ) : Store<Long, TiviShow> by storeBuilder(

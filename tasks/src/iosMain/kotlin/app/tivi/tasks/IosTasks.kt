@@ -10,6 +10,7 @@ import app.tivi.util.launchOrThrow
 import co.touchlab.kermit.Logger
 import kotlin.time.Duration.Companion.hours
 import kotlinx.cinterop.ExperimentalForeignApi
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.runBlocking
 import kotlinx.datetime.Clock
 import kotlinx.datetime.toNSDate
@@ -26,7 +27,7 @@ import platform.Foundation.NSDate
 class IosTasks(
   updateLibraryShows: Lazy<UpdateLibraryShows>,
   scheduleEpisodeNotifications: Lazy<ScheduleEpisodeNotifications>,
-  private val scope: ApplicationCoroutineScope,
+  @ApplicationCoroutineScope private val scope: CoroutineScope,
 ) : Tasks {
   private val taskScheduler by lazy { BGTaskScheduler.sharedScheduler }
   private val logger by lazy { Logger.withTag("IosTasks") }

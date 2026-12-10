@@ -20,6 +20,8 @@ import com.slack.circuit.runtime.CircuitContext
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import kotlin.time.Duration.Companion.minutes
 import kotlin.time.Duration.Companion.seconds
 import kotlinx.coroutines.CoroutineScope
@@ -31,7 +33,7 @@ import me.tatarka.inject.annotations.Inject
 
 @Inject
 class DevNotificationsPresenterFactory(
-  private val presenterFactory: (Navigator) -> DevNotificationsPresenter,
+  private val presenterFactory: DevNotificationsPresenter.Factory,
 ) : Presenter.Factory {
   override fun create(
     screen: Screen,
@@ -43,7 +45,7 @@ class DevNotificationsPresenterFactory(
   }
 }
 
-@Inject
+@AssistedInject
 class DevNotificationsPresenter(
   @Assisted private val navigator: Navigator,
   private val notificationsManager: NotificationManager,
@@ -105,5 +107,10 @@ class DevNotificationsPresenter(
       pendingNotifications = pending,
       eventSink = wrapEventSink(eventSink),
     )
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(navigator: Navigator): DevNotificationsPresenter
   }
 }

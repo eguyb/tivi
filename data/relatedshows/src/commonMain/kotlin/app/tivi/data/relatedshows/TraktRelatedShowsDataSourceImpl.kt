@@ -19,7 +19,7 @@ class TraktRelatedShowsDataSourceImpl(
   private val idMapper: ShowIdToTraktOrImdbIdMapper,
   private val showService: Lazy<TraktShowsApi>,
   showMapper: TraktShowToTiviShow,
-) : TraktRelatedShowsDataSource {
+) : RelatedShowsDataSource {
   private val entryMapper = IndexedMapper<TraktShow, RelatedShowEntry> { index, _ ->
     RelatedShowEntry(showId = 0, otherShowId = 0, orderIndex = index)
   }

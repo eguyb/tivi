@@ -38,6 +38,8 @@ import com.slack.circuit.runtime.CircuitContext
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.AssistedFactory
+import dev.zacsweers.metro.AssistedInject
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.filter
 import me.tatarka.inject.annotations.Assisted
@@ -45,7 +47,7 @@ import me.tatarka.inject.annotations.Inject
 
 @Inject
 class UpNextUiPresenterFactory(
-  private val presenterFactory: (Navigator) -> UpNextPresenter,
+  private val presenterFactory: UpNextPresenter.Factory,
 ) : Presenter.Factory {
   override fun create(
     screen: Screen,
@@ -57,7 +59,7 @@ class UpNextUiPresenterFactory(
   }
 }
 
-@Inject
+@AssistedInject
 class UpNextPresenter(
   @Assisted private val navigator: Navigator,
   private val observePagedUpNextShows: Lazy<ObservePagedUpNextShows>,
@@ -172,5 +174,10 @@ class UpNextPresenter(
       SortOption.LAST_WATCHED,
       SortOption.AIR_DATE,
     )
+  }
+
+  @AssistedFactory
+  fun interface Factory {
+    operator fun invoke(navigator: Navigator): UpNextPresenter
   }
 }

@@ -40,7 +40,6 @@ import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.screen.PopResult
 import com.slack.circuit.runtime.screen.Screen
 import kotlinx.collections.immutable.ImmutableList
-import kotlinx.coroutines.CoroutineScope
 import me.tatarka.inject.annotations.Inject
 
 interface TiviContent {
@@ -55,7 +54,7 @@ interface TiviContent {
 
 @Inject
 class DefaultTiviContent(
-  private val rootViewModel: (CoroutineScope) -> RootViewModel,
+  private val rootViewModel: RootViewModel.Factory,
   private val circuit: Circuit,
   private val analytics: Analytics,
   private val tiviDateFormatter: TiviDateFormatter,

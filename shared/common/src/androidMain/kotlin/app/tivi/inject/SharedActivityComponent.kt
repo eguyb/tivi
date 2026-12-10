@@ -9,7 +9,6 @@ import java.util.Locale
 import me.tatarka.inject.annotations.Provides
 
 interface SharedActivityComponent {
-  @get:Provides
   val activity: Activity
 
   @Provides

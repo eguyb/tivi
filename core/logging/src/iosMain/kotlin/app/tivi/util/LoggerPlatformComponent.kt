@@ -8,7 +8,6 @@ import me.tatarka.inject.annotations.IntoSet
 import me.tatarka.inject.annotations.Provides
 
 actual interface LoggerPlatformComponent {
-  @get:Provides
   val setCrashReportingEnabledAction: SetCrashReportingEnabledAction
 
   @Provides

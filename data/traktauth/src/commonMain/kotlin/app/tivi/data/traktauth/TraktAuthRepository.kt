@@ -10,6 +10,7 @@ import app.tivi.util.AppCoroutineDispatchers
 import app.tivi.util.launchOrThrow
 import co.touchlab.kermit.Logger
 import kotlin.time.Duration.Companion.hours
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.map
@@ -22,7 +23,7 @@ import me.tatarka.inject.annotations.Inject
 @ApplicationScope
 @Inject
 class TraktAuthRepository(
-  private val scope: ApplicationCoroutineScope,
+  @ApplicationCoroutineScope private val scope: CoroutineScope,
   private val dispatchers: AppCoroutineDispatchers,
   private val authStore: AuthStore,
   private val loginAction: Lazy<TraktLoginAction>,

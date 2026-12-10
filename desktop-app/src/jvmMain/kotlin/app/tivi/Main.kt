@@ -10,7 +10,6 @@ import androidx.compose.ui.window.Window
 import androidx.compose.ui.window.application
 import app.tivi.inject.DesktopApplicationComponent
 import app.tivi.inject.WindowComponent
-import app.tivi.inject.create
 import app.tivi.screens.DiscoverScreen
 import com.slack.circuit.backstack.rememberSaveableBackStack
 import com.slack.circuit.foundation.rememberCircuitNavigator

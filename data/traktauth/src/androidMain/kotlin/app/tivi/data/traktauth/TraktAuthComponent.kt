@@ -5,6 +5,7 @@ package app.tivi.data.traktauth
 
 import android.app.Application
 import android.content.Context
+import android.content.SharedPreferences
 import android.net.Uri
 import app.tivi.appinitializers.AppInitializer
 import app.tivi.data.traktauth.store.AuthSharedPreferences
@@ -34,11 +35,12 @@ actual interface TraktAuthComponent {
     info: TraktOAuthInfo,
   ): ClientAuthentication = ClientSecretBasic(info.clientSecret)
 
+  @AuthSharedPreferences
   @ApplicationScope
   @Provides
   fun provideAuthSharedPrefs(
     application: Application,
-  ): AuthSharedPreferences {
+  ): SharedPreferences {
     return application.getSharedPreferences("trakt_auth", Context.MODE_PRIVATE)
   }
 

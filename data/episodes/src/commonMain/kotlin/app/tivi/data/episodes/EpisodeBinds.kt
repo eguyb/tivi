@@ -12,28 +12,33 @@ import app.tivi.data.episodes.datasource.TraktEpisodeDataSourceImpl
 import app.tivi.data.episodes.datasource.TraktEpisodeWatchesDataSource
 import app.tivi.data.episodes.datasource.TraktSeasonsEpisodesDataSourceImpl
 import me.tatarka.inject.annotations.Provides
+import me.tatarka.inject.annotations.Qualifier
 
 interface EpisodeBinds {
 
+  @TraktEpisodeDataSource
   @Provides
   fun provideTraktEpisodeDataSource(
     bind: TraktEpisodeDataSourceImpl,
-  ): TraktEpisodeDataSource = bind
+  ): EpisodeDataSource = bind
 
+  @TmdbEpisodeDataSource
   @Provides
   fun provideTmdbEpisodeDataSource(
     bind: TmdbEpisodeDataSourceImpl,
-  ): TmdbEpisodeDataSource = bind
+  ): EpisodeDataSource = bind
 
+  @TraktSeasonsEpisodesDataSource
   @Provides
   fun provideTraktSeasonsEpisodesDataSource(
     bind: TraktSeasonsEpisodesDataSourceImpl,
-  ): TraktSeasonsEpisodesDataSource = bind
+  ): SeasonsEpisodesDataSource = bind
 
+  @TmdbSeasonsEpisodesDataSource
   @Provides
   fun provideTmdbSeasonsEpisodesDataSource(
     bind: TmdbSeasonsEpisodesDataSourceImpl,
-  ): TmdbSeasonsEpisodesDataSource = bind
+  ): SeasonsEpisodesDataSource = bind
 
   @Provides
   fun provideEpisodeWatchesDataSource(
@@ -41,8 +46,14 @@ interface EpisodeBinds {
   ): EpisodeWatchesDataSource = bind
 }
 
-typealias TmdbEpisodeDataSource = EpisodeDataSource
-typealias TraktEpisodeDataSource = EpisodeDataSource
+@Qualifier
+annotation class TmdbEpisodeDataSource
 
-typealias TmdbSeasonsEpisodesDataSource = SeasonsEpisodesDataSource
-typealias TraktSeasonsEpisodesDataSource = SeasonsEpisodesDataSource
+@Qualifier
+annotation class TraktEpisodeDataSource
+
+@Qualifier
+annotation class TmdbSeasonsEpisodesDataSource
+
+@Qualifier
+annotation class TraktSeasonsEpisodesDataSource
