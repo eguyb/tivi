@@ -14,8 +14,8 @@ import com.google.android.gms.auth.blockstore.StoreBytesData
 import com.google.android.gms.common.ConnectionResult
 import com.google.android.gms.common.GoogleApiAvailability
 import com.google.android.gms.common.api.AvailabilityException
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.tasks.await
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class BlockStoreAuthStore(

@@ -8,7 +8,7 @@ import android.app.Application
 import android.os.Bundle
 import app.tivi.extensions.unsafeLazy
 import com.google.firebase.analytics.FirebaseAnalytics
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TiviFirebaseAnalytics(

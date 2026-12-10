@@ -3,7 +3,7 @@
 
 package app.tivi.data.recommendedshows
 
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 
 interface RecommendedShowsBinds {
   @Provides

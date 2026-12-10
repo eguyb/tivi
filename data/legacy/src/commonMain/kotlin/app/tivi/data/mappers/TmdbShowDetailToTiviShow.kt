@@ -5,7 +5,7 @@ package app.tivi.data.mappers
 
 import app.moviebase.tmdb.model.TmdbShowDetail
 import app.tivi.data.models.TiviShow
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TmdbShowDetailToTiviShow : Mapper<TmdbShowDetail, TiviShow> {

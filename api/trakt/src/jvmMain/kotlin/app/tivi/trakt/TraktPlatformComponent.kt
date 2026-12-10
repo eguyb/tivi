@@ -7,8 +7,8 @@ import app.tivi.app.ApplicationInfo
 import app.tivi.data.traktauth.TraktAuthRepository
 import app.tivi.data.traktauth.TraktOAuthInfo
 import app.tivi.inject.ApplicationScope
+import dev.zacsweers.metro.Provides
 import io.ktor.client.engine.okhttp.OkHttp
-import me.tatarka.inject.annotations.Provides
 import okhttp3.OkHttpClient
 
 actual interface TraktPlatformComponent {

@@ -8,9 +8,9 @@ import app.tivi.domain.Interactor
 import app.tivi.domain.UserInitiatedParams
 import app.tivi.domain.interactors.UpdateShowSeasons.Params
 import app.tivi.util.AppCoroutineDispatchers
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.withContext
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class UpdateShowSeasons(

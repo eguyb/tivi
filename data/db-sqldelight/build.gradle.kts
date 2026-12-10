@@ -22,8 +22,6 @@ kotlin {
         api(libs.kotlinx.atomicfu)
         api(libs.kotlin.coroutines.core)
 
-        implementation(libs.kotlininject.runtime)
-
         implementation(libs.sqldelight.coroutines)
         implementation(libs.sqldelight.primitive)
         implementation(libs.paging.common)

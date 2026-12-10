@@ -5,7 +5,7 @@ package app.tivi.data.mappers
 
 import app.moviebase.tmdb.model.TmdbSeasonDetail
 import app.tivi.data.models.Season
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TmdbSeasonDetailToSeason : Mapper<TmdbSeasonDetail, Season> {

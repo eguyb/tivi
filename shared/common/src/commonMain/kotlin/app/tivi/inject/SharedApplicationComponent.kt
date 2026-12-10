@@ -32,12 +32,12 @@ import app.tivi.trakt.TraktComponent
 import app.tivi.util.AppCoroutineDispatchers
 import app.tivi.util.LoggerComponent
 import app.tivi.util.PowerControllerComponent
+import dev.zacsweers.metro.Provides
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.SupervisorJob
-import me.tatarka.inject.annotations.Provides
 
 expect interface SharedPlatformApplicationComponent
 

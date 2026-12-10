@@ -18,8 +18,6 @@ kotlin {
 
         api(projects.api.trakt)
         api(projects.api.tmdb)
-
-        implementation(libs.kotlininject.runtime)
       }
     }
   }

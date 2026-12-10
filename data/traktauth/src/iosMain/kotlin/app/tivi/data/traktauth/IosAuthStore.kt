@@ -10,9 +10,9 @@ import com.russhwolf.settings.ExperimentalSettingsApi
 import com.russhwolf.settings.ExperimentalSettingsImplementation
 import com.russhwolf.settings.KeychainSettings
 import com.russhwolf.settings.set
+import dev.zacsweers.metro.Inject
 import kotlinx.cinterop.ExperimentalForeignApi
 import kotlinx.coroutines.withContext
-import me.tatarka.inject.annotations.Inject
 import platform.Foundation.CFBridgingRetain
 import platform.Security.kSecAttrAccessible
 import platform.Security.kSecAttrAccessibleAfterFirstUnlock

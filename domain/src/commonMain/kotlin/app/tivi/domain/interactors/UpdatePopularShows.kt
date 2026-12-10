@@ -12,8 +12,8 @@ import app.tivi.domain.UserInitiatedParams
 import app.tivi.domain.interactors.UpdatePopularShows.Params
 import app.tivi.util.AppCoroutineDispatchers
 import app.tivi.util.parallelForEach
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.withContext
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class UpdatePopularShows(

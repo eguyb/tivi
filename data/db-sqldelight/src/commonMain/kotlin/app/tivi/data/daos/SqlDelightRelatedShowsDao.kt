@@ -10,8 +10,8 @@ import app.tivi.data.compoundmodels.RelatedShowEntryWithShow
 import app.tivi.data.models.RelatedShowEntry
 import app.tivi.data.models.TiviShow
 import app.tivi.util.AppCoroutineDispatchers
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.flow.Flow
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class SqlDelightRelatedShowsDao(

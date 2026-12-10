@@ -5,7 +5,7 @@ package app.tivi.data.mappers
 
 import app.moviebase.trakt.model.TraktShowStatus
 import app.tivi.data.models.ShowStatus
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TraktStatusToShowStatus : Mapper<TraktShowStatus, ShowStatus> {

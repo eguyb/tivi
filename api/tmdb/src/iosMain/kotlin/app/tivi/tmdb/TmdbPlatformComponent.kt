@@ -7,11 +7,11 @@ import app.moviebase.tmdb.Tmdb3
 import app.tivi.app.ApplicationInfo
 import app.tivi.inject.ApplicationScope
 import co.touchlab.kermit.Logger
+import dev.zacsweers.metro.Provides
 import io.ktor.client.engine.darwin.Darwin
 import io.ktor.client.plugins.HttpRequestRetry
 import io.ktor.client.plugins.logging.LogLevel
 import io.ktor.http.HttpStatusCode
-import me.tatarka.inject.annotations.Provides
 
 actual interface TmdbPlatformComponent {
   @ApplicationScope

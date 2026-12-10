@@ -9,9 +9,7 @@ compose-multiplatform = "1.7.0"
 coroutines = "1.9.0"
 haze = "0.7.3"
 kotlin = "2.5.0"
-kotlininject = "0.9.0"
 metro = "1.6.1"
-ksp = "2.3.15"
 lyricist = "1.7.0"
 moko-permissions = "0.18.1"
 multiplatformsettings = "1.2.0"
@@ -37,7 +35,6 @@ compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "
 kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 kotlin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "kotlin" }
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
-ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 metro = { id = "dev.zacsweers.metro", version.ref = "metro" }
 licensee = { id ="app.cash.licensee", version.ref = "licensee" }
 gms-googleServices = "com.google.gms.google-services:4.4.2"
@@ -108,8 +105,6 @@ kotlin-coroutines-swing = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-s
 kotlin-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
 kotlinx-coroutines-playservices = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-play-services", version.ref = "coroutines" }
 
-kotlininject-compiler = { module = "me.tatarka.inject:kotlin-inject-compiler-ksp", version.ref = "kotlininject" }
-kotlininject-runtime = { module = "me.tatarka.inject:kotlin-inject-runtime", version.ref = "kotlininject" }
 
 leakCanary = "com.squareup.leakcanary:leakcanary-android:2.14"
 

@@ -3,7 +3,7 @@
 
 package app.tivi.data.followedshows
 
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 
 interface FollowedShowsBinds {
   @Provides

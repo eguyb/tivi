@@ -12,11 +12,11 @@ import app.tivi.settings.TiviPreferences
 import app.tivi.util.AppCoroutineDispatchers
 import app.tivi.util.TiviDateFormatter
 import co.touchlab.kermit.Logger
+import dev.zacsweers.metro.Inject
 import kotlin.time.Duration
 import kotlin.time.Duration.Companion.days
 import kotlinx.coroutines.withContext
 import kotlinx.datetime.Clock
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class ScheduleDebugEpisodeNotification(

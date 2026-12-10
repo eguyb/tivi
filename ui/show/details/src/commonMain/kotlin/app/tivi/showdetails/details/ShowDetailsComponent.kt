@@ -6,8 +6,8 @@ package app.tivi.showdetails.details
 import app.tivi.inject.ActivityScope
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.ui.Ui
-import me.tatarka.inject.annotations.IntoSet
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.IntoSet
+import dev.zacsweers.metro.Provides
 
 interface ShowDetailsComponent {
   @IntoSet

@@ -4,7 +4,7 @@
 package app.tivi.home
 
 import app.tivi.inject.ActivityScope
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 
 interface RootUiComponent {
   @Provides

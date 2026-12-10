@@ -9,9 +9,9 @@ import app.tivi.data.Database
 import app.tivi.data.models.FollowedShowEntry
 import app.tivi.data.models.PendingAction
 import app.tivi.util.AppCoroutineDispatchers
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class SqlDelightFollowedShowsDao(

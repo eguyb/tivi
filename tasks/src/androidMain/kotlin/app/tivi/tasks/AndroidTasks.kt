@@ -11,9 +11,9 @@ import androidx.work.OneTimeWorkRequest
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import co.touchlab.kermit.Logger
+import dev.zacsweers.metro.Inject
 import kotlin.time.Duration.Companion.hours
 import kotlin.time.toJavaDuration
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class AndroidTasks(

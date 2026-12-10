@@ -5,8 +5,8 @@ package app.tivi.tasks
 
 import app.tivi.appinitializers.AppInitializer
 import app.tivi.inject.ApplicationScope
-import me.tatarka.inject.annotations.IntoSet
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.IntoSet
+import dev.zacsweers.metro.Provides
 
 interface TasksComponent : TasksPlatformComponent {
   @ApplicationScope

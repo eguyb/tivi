@@ -5,13 +5,13 @@ package app.tivi.data.licenses.fetcher
 
 import app.tivi.data.licenses.LicenseItem
 import app.tivi.util.AppCoroutineDispatchers
+import dev.zacsweers.metro.Inject
 import kotlinx.cinterop.ExperimentalForeignApi
 import kotlinx.cinterop.addressOf
 import kotlinx.cinterop.usePinned
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.json.Json
-import me.tatarka.inject.annotations.Inject
 import platform.Foundation.NSBundle
 import platform.Foundation.NSData
 import platform.Foundation.NSFileManager

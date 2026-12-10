@@ -5,7 +5,7 @@ package app.tivi.data.mappers
 
 import app.moviebase.trakt.model.TraktUserListItem
 import app.tivi.data.models.FollowedShowEntry
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TraktListItemToFollowedShowEntry : Mapper<TraktUserListItem, FollowedShowEntry> {

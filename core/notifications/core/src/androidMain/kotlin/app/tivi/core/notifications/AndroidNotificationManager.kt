@@ -20,9 +20,9 @@ import app.tivi.common.ui.resources.settings_notifications_airing_episodes_title
 import app.tivi.data.models.Notification
 import app.tivi.data.models.NotificationChannel
 import co.touchlab.kermit.Logger
+import dev.zacsweers.metro.Inject
 import kotlin.time.Duration.Companion.minutes
 import kotlinx.datetime.Clock
-import me.tatarka.inject.annotations.Inject
 import org.jetbrains.compose.resources.getString
 
 @Inject

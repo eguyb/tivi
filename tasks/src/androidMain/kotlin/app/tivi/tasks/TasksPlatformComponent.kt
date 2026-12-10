@@ -6,7 +6,7 @@ package app.tivi.tasks
 import android.app.Application
 import androidx.work.WorkManager
 import app.tivi.inject.ApplicationScope
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 
 actual interface TasksPlatformComponent {
   @ApplicationScope

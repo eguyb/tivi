@@ -3,7 +3,7 @@
 
 package app.tivi.data.traktauth
 
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class DesktopTraktLoginAction : TraktLoginAction {

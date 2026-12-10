@@ -18,6 +18,7 @@ import app.tivi.data.models.Notification
 import app.tivi.data.models.NotificationChannel
 import app.tivi.inject.ApplicationScope
 import app.tivi.util.AppCoroutineDispatchers
+import dev.zacsweers.metro.Inject
 import kotlin.time.Duration.Companion.days
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.SupervisorJob
@@ -27,7 +28,6 @@ import kotlinx.datetime.Clock
 import kotlinx.datetime.Instant
 import kotlinx.datetime.toJavaInstant
 import kotlinx.datetime.toKotlinInstant
-import me.tatarka.inject.annotations.Inject
 import okio.BufferedSink
 import okio.BufferedSource
 import okio.FileSystem

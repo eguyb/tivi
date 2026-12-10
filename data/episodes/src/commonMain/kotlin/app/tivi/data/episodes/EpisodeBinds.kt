@@ -11,8 +11,8 @@ import app.tivi.data.episodes.datasource.TmdbSeasonsEpisodesDataSourceImpl
 import app.tivi.data.episodes.datasource.TraktEpisodeDataSourceImpl
 import app.tivi.data.episodes.datasource.TraktEpisodeWatchesDataSource
 import app.tivi.data.episodes.datasource.TraktSeasonsEpisodesDataSourceImpl
-import me.tatarka.inject.annotations.Provides
-import me.tatarka.inject.annotations.Qualifier
+import dev.zacsweers.metro.Provides
+import dev.zacsweers.metro.Qualifier
 
 interface EpisodeBinds {
 

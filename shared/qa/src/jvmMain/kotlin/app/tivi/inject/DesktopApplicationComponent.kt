@@ -4,9 +4,8 @@
 package app.tivi.inject
 
 import dev.zacsweers.metro.DependencyGraph
-import me.tatarka.inject.annotations.Component
 
-@Component
+@DependencyGraph
 @ApplicationScope
 abstract class DesktopApplicationComponent :
   SharedApplicationComponent,

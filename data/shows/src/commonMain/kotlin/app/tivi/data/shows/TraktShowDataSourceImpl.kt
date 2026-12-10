@@ -11,7 +11,7 @@ import app.moviebase.trakt.model.TraktSearchQuery
 import app.moviebase.trakt.model.TraktSearchType
 import app.tivi.data.mappers.TraktShowToTiviShow
 import app.tivi.data.models.TiviShow
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TraktShowDataSourceImpl(

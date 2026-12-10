@@ -10,7 +10,7 @@ import app.tivi.data.mappers.TraktTrendingShowToTrendingShowEntry
 import app.tivi.data.mappers.pairMapperOf
 import app.tivi.data.models.TiviShow
 import app.tivi.data.models.TrendingShowEntry
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TraktTrendingShowsDataSource(

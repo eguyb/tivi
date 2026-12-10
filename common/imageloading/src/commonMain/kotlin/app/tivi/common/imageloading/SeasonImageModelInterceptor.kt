@@ -12,9 +12,9 @@ import app.tivi.util.cancellableRunCatching
 import coil3.intercept.Interceptor
 import coil3.request.ImageResult
 import coil3.size.pxOrElse
+import dev.zacsweers.metro.Inject
 import kotlin.time.Duration.Companion.days
 import kotlinx.coroutines.withContext
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class SeasonImageModelInterceptor(

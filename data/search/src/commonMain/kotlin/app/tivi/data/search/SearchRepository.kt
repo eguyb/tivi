@@ -12,8 +12,8 @@ import app.tivi.data.models.TiviShow
 import app.tivi.inject.ApplicationScope
 import app.tivi.util.AppCoroutineDispatchers
 import app.tivi.util.cancellableRunCatching
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.withContext
-import me.tatarka.inject.annotations.Inject
 
 @ApplicationScope
 @Inject

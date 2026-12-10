@@ -6,11 +6,11 @@ package app.tivi.data.licenses.fetcher
 import android.app.Application
 import app.tivi.data.licenses.LicenseItem
 import app.tivi.util.AppCoroutineDispatchers
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.decodeFromStream
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class AndroidLicensesFetcherImpl(

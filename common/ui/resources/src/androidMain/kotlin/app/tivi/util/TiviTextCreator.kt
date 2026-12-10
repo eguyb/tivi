@@ -8,12 +8,12 @@ import app.tivi.common.ui.resources.airs_text
 import app.tivi.common.ui.resources.getStringBlocking
 import app.tivi.data.models.TiviShow
 import app.tivi.inject.ActivityScope
+import dev.zacsweers.metro.Inject
 import java.time.format.TextStyle
 import java.util.Locale
 import kotlinx.datetime.toJavaLocalTime
 import kotlinx.datetime.toJavaZoneId
 import kotlinx.datetime.toKotlinLocalTime
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 @ActivityScope

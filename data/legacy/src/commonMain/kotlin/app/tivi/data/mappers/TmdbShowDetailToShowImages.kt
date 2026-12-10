@@ -7,7 +7,7 @@ import app.moviebase.tmdb.model.TmdbFileImage
 import app.moviebase.tmdb.model.TmdbShowDetail
 import app.tivi.data.models.ImageType
 import app.tivi.data.models.ShowTmdbImage
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TmdbShowDetailToShowImages : Mapper<TmdbShowDetail, List<ShowTmdbImage>> {

@@ -26,8 +26,6 @@ kotlin {
 
         implementation(libs.playservices.blockstore)
         implementation(libs.kotlinx.coroutines.playservices)
-
-        implementation(libs.kotlininject.runtime)
       }
     }
 

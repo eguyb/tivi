@@ -6,8 +6,8 @@ package app.tivi.tmdb
 import app.tivi.appinitializers.AppInitializer
 import app.tivi.inject.ApplicationCoroutineScope
 import app.tivi.util.launchOrThrow
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.CoroutineScope
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class TmdbInitializer(

@@ -7,10 +7,10 @@ import app.tivi.data.daos.UserDao
 import app.tivi.data.db.DatabaseTransactionRunner
 import app.tivi.data.models.TraktUser
 import app.tivi.inject.ApplicationScope
+import dev.zacsweers.metro.Inject
 import kotlin.time.Duration.Companion.days
 import kotlinx.coroutines.flow.Flow
 import kotlinx.datetime.Clock
-import me.tatarka.inject.annotations.Inject
 
 @ApplicationScope
 @Inject

@@ -11,7 +11,7 @@ import app.tivi.data.mappers.pairMapperOf
 import app.tivi.data.models.AnticipatedShowEntry
 import app.tivi.data.models.TiviShow
 import app.tivi.trakt.TraktShowsApiExtra
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TraktAnticipatedShowsDataSource(

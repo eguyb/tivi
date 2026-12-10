@@ -5,7 +5,7 @@ package app.tivi.data.mappers
 
 import app.moviebase.tmdb.model.TmdbEpisodeDetail
 import app.tivi.data.models.Episode
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TmdbEpisodeDetailToEpisode : Mapper<TmdbEpisodeDetail, Episode> {

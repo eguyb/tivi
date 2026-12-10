@@ -4,10 +4,10 @@
 package app.tivi.data.traktauth
 
 import co.touchlab.kermit.Logger
+import dev.zacsweers.metro.Inject
 import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
 import kotlin.coroutines.suspendCoroutine
-import me.tatarka.inject.annotations.Inject
 import net.openid.appauth.AuthState as AppAuthState
 import net.openid.appauth.AuthorizationService
 import net.openid.appauth.AuthorizationServiceConfiguration

@@ -11,9 +11,9 @@ import coil3.intercept.Interceptor
 import coil3.request.ImageResult
 import coil3.size.pxOrElse
 import coil3.toUri
+import dev.zacsweers.metro.Inject
 import kotlin.random.Random
 import kotlinx.coroutines.withContext
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class HideArtworkInterceptor(

@@ -6,8 +6,8 @@ package app.tivi.settings
 import app.tivi.inject.ApplicationScope
 import com.russhwolf.settings.ObservableSettings
 import com.russhwolf.settings.PreferencesSettings
+import dev.zacsweers.metro.Provides
 import java.util.prefs.Preferences
-import me.tatarka.inject.annotations.Provides
 
 actual interface PreferencesPlatformComponent {
   @ApplicationScope

@@ -6,8 +6,8 @@ package app.tivi.domain.interactors
 import app.tivi.data.daos.UserDao
 import app.tivi.domain.Interactor
 import app.tivi.util.AppCoroutineDispatchers
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.withContext
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class ClearUserDetails(

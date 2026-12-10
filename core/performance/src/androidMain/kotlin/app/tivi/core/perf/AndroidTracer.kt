@@ -4,7 +4,7 @@
 package app.tivi.core.perf
 
 import com.google.firebase.perf.trace as firebaseTrace
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class AndroidTracer : Tracer {

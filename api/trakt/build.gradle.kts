@@ -47,8 +47,6 @@ kotlin {
         implementation(libs.ktor.client.contentnegotiation)
 
         api(libs.kotlin.coroutines.core)
-
-        api(libs.kotlininject.runtime)
       }
     }
 

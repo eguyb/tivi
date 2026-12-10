@@ -15,13 +15,13 @@ import app.tivi.data.util.inPast
 import app.tivi.data.util.syncerForEntity
 import app.tivi.inject.ApplicationScope
 import co.touchlab.kermit.Logger
+import dev.zacsweers.metro.Inject
 import kotlin.time.Duration.Companion.hours
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import kotlinx.datetime.Clock
 import kotlinx.datetime.Instant
-import me.tatarka.inject.annotations.Inject
 
 @ApplicationScope
 @Inject

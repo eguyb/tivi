@@ -8,7 +8,7 @@ import app.moviebase.trakt.api.TraktUsersApi
 import app.moviebase.trakt.model.TraktUserSlug
 import app.tivi.data.mappers.UserToTraktUser
 import app.tivi.data.models.TraktUser
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TraktUsersDataSource(

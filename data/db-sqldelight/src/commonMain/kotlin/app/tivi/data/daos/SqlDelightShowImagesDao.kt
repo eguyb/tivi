@@ -8,8 +8,8 @@ import app.cash.sqldelight.coroutines.mapToList
 import app.tivi.data.Database
 import app.tivi.data.models.ShowTmdbImage
 import app.tivi.util.AppCoroutineDispatchers
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.flow.Flow
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class SqlDelightShowImagesDao(

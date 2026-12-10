@@ -5,7 +5,7 @@ package app.tivi.inject
 
 import android.app.Activity
 import dev.zacsweers.metro.GraphExtension
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 
 @ActivityScope
 @GraphExtension
@@ -14,7 +14,7 @@ abstract class AndroidActivityComponent :
   ProdUiComponent {
   @GraphExtension.Factory
   fun interface Factory {
-    fun create(@dev.zacsweers.metro.Provides activity: Activity): AndroidActivityComponent
+    fun create(@Provides activity: Activity): AndroidActivityComponent
   }
 
   companion object {

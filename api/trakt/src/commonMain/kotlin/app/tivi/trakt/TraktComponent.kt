@@ -14,7 +14,7 @@ import app.tivi.app.ApplicationInfo
 import app.tivi.data.traktauth.TraktClient
 import app.tivi.data.traktauth.TraktOAuthInfo
 import app.tivi.inject.ApplicationScope
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 
 expect interface TraktPlatformComponent
 

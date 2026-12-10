@@ -8,7 +8,7 @@ import app.tivi.app.Flavor
 import app.tivi.appinitializers.AppInitializer
 import co.touchlab.kermit.Logger
 import co.touchlab.kermit.Severity
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class KermitInitializer(

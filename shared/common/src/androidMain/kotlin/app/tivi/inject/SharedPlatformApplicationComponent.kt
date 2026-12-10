@@ -10,9 +10,9 @@ import app.tivi.app.Flavor
 import app.tivi.app.Platform
 import app.tivi.core.notifications.PendingNotificationStore
 import app.tivi.tasks.TiviWorkerFactory
+import dev.zacsweers.metro.Provides
 import java.io.File
 import java.util.concurrent.TimeUnit
-import me.tatarka.inject.annotations.Provides
 import okhttp3.Cache
 import okhttp3.ConnectionPool
 import okhttp3.Dispatcher

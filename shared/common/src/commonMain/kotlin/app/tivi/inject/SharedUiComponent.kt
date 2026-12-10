@@ -24,7 +24,7 @@ import app.tivi.showdetails.seasons.ShowSeasonsComponent
 import com.slack.circuit.foundation.Circuit
 import com.slack.circuit.runtime.presenter.Presenter
 import com.slack.circuit.runtime.ui.Ui
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 
 interface SharedUiComponent :
   AccountComponent,

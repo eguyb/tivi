@@ -8,8 +8,8 @@ import app.tivi.appinitializers.AppInitializer
 import coil3.ImageLoader
 import coil3.PlatformContext
 import coil3.intercept.Interceptor
-import me.tatarka.inject.annotations.IntoSet
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.IntoSet
+import dev.zacsweers.metro.Provides
 
 expect interface ImageLoadingPlatformComponent
 

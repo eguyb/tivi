@@ -39,8 +39,8 @@ import com.slack.circuit.retained.continuityRetainedStateRegistry
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.screen.PopResult
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.Inject
 import kotlinx.collections.immutable.ImmutableList
-import me.tatarka.inject.annotations.Inject
 
 interface TiviContent {
   @Composable

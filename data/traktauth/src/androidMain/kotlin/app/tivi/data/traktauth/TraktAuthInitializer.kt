@@ -4,7 +4,7 @@
 package app.tivi.data.traktauth
 
 import app.tivi.appinitializers.AppInitializer
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TraktAuthInitializer(

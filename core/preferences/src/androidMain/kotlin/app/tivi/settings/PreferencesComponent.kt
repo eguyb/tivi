@@ -11,8 +11,8 @@ import android.preference.PreferenceManager
 import app.tivi.inject.ApplicationScope
 import com.russhwolf.settings.ObservableSettings
 import com.russhwolf.settings.SharedPreferencesSettings
-import me.tatarka.inject.annotations.Provides
-import me.tatarka.inject.annotations.Qualifier
+import dev.zacsweers.metro.Provides
+import dev.zacsweers.metro.Qualifier
 
 actual interface PreferencesPlatformComponent {
   @ApplicationScope

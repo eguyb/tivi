@@ -3,6 +3,7 @@
 
 package app.tivi.util
 
+import dev.zacsweers.metro.Inject
 import java.time.LocalDateTime as JavaLocalDateTime
 import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
@@ -21,7 +22,6 @@ import kotlinx.datetime.toJavaLocalDateTime
 import kotlinx.datetime.toJavaLocalTime
 import kotlinx.datetime.toJavaZoneId
 import kotlinx.datetime.toLocalDateTime
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 actual class TiviDateFormatter(

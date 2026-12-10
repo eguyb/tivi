@@ -20,8 +20,6 @@ kotlin {
 
         implementation(projects.api.tmdb)
 
-        implementation(libs.kotlininject.runtime)
-
         api(libs.coil.core)
         api(libs.coil.network)
       }

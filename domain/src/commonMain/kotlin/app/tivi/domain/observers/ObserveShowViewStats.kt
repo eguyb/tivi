@@ -6,8 +6,8 @@ package app.tivi.domain.observers
 import app.tivi.data.daos.WatchedShowDao
 import app.tivi.data.views.ShowsWatchStats
 import app.tivi.domain.SubjectInteractor
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.flow.Flow
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class ObserveShowViewStats(

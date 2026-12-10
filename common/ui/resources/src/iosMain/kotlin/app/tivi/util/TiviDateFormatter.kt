@@ -3,6 +3,7 @@
 
 package app.tivi.util
 
+import dev.zacsweers.metro.Inject
 import kotlin.time.Duration.Companion.days
 import kotlinx.cinterop.ExperimentalForeignApi
 import kotlinx.cinterop.convert
@@ -14,7 +15,6 @@ import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toNSDate
 import kotlinx.datetime.toNSDateComponents
 import kotlinx.datetime.toNSTimeZone
-import me.tatarka.inject.annotations.Inject
 import platform.Foundation.NSCalendar
 import platform.Foundation.NSCalendar.Companion.currentCalendar
 import platform.Foundation.NSCalendarMatchNextTime

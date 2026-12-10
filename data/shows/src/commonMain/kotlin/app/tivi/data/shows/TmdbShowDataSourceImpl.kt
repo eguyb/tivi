@@ -6,7 +6,7 @@ package app.tivi.data.shows
 import app.moviebase.tmdb.Tmdb3
 import app.tivi.data.mappers.TmdbShowDetailToTiviShow
 import app.tivi.data.models.TiviShow
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TmdbShowDataSourceImpl(

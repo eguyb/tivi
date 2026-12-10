@@ -6,7 +6,7 @@ package app.tivi.data.mappers
 import app.moviebase.trakt.model.TraktMediaItem
 import app.tivi.data.models.TiviShow
 import app.tivi.data.models.WatchedShowEntry
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TraktBaseShowToWatchedShowEntry(

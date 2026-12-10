@@ -4,7 +4,7 @@
 package app.tivi.data
 
 import app.tivi.data.db.DatabaseTransactionRunner
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class SqlDelightTransactionRunner(private val db: Database) : DatabaseTransactionRunner {

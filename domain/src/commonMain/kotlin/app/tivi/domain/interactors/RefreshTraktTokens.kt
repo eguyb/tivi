@@ -6,7 +6,7 @@ package app.tivi.domain.interactors
 import app.tivi.data.traktauth.AuthState
 import app.tivi.data.traktauth.TraktAuthRepository
 import app.tivi.domain.Interactor
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class RefreshTraktTokens(

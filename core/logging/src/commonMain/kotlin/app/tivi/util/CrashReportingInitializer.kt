@@ -6,8 +6,8 @@ package app.tivi.util
 import app.tivi.appinitializers.AppInitializer
 import app.tivi.inject.ApplicationCoroutineScope
 import app.tivi.settings.TiviPreferences
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.CoroutineScope
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class CrashReportingInitializer(

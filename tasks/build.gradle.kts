@@ -14,7 +14,6 @@ kotlin {
         implementation(projects.core.base)
         implementation(projects.core.notifications.core)
         implementation(projects.domain)
-        implementation(libs.kotlininject.runtime)
       }
     }
 

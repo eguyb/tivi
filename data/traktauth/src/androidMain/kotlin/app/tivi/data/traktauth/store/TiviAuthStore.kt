@@ -4,7 +4,7 @@
 package app.tivi.data.traktauth.store
 
 import app.tivi.data.traktauth.AuthState
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TiviAuthStore(

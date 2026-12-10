@@ -7,7 +7,7 @@ import app.tivi.data.daos.LastRequestDao
 import app.tivi.data.lastrequests.GroupLastRequestStore
 import app.tivi.data.models.Request
 import app.tivi.inject.ApplicationScope
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @ApplicationScope
 @Inject

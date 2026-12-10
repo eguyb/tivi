@@ -11,9 +11,9 @@ import app.tivi.data.compoundmodels.EpisodeWithSeason
 import app.tivi.data.models.Episode
 import app.tivi.data.models.Season
 import app.tivi.util.AppCoroutineDispatchers
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.flow.Flow
 import kotlinx.datetime.Instant
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class SqlDelightEpisodesDao(

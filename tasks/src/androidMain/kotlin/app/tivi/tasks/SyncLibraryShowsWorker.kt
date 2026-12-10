@@ -8,9 +8,9 @@ import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
 import app.tivi.domain.interactors.UpdateLibraryShows
 import co.touchlab.kermit.Logger
+import dev.zacsweers.metro.Assisted
 import dev.zacsweers.metro.AssistedFactory
 import dev.zacsweers.metro.AssistedInject
-import me.tatarka.inject.annotations.Assisted
 
 @AssistedInject
 class SyncLibraryShowsWorker(

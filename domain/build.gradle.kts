@@ -36,8 +36,6 @@ kotlin {
         implementation(projects.api.tmdb)
 
         api(libs.paging.common)
-
-        implementation(libs.kotlininject.runtime)
       }
     }
   }

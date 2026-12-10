@@ -6,7 +6,7 @@ package app.tivi.data.licenses.store
 import app.tivi.data.licenses.LicenseItem
 import app.tivi.data.licenses.fetcher.LicensesFetcher
 import co.touchlab.kermit.Logger
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class LicensesStoreImpl(

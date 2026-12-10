@@ -4,7 +4,7 @@
 package app.tivi.inject
 
 import app.tivi.app.Flavor
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 
 interface ProdApplicationComponent {
   @Provides

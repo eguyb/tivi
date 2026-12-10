@@ -6,9 +6,9 @@ package app.tivi.domain.interactors
 import app.tivi.data.episodes.SeasonsEpisodesRepository
 import app.tivi.domain.Interactor
 import app.tivi.util.AppCoroutineDispatchers
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.withContext
 import kotlinx.datetime.Instant
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class AddEpisodeWatch(

@@ -8,13 +8,13 @@ import app.tivi.domain.interactors.UpdateLibraryShows
 import app.tivi.inject.ApplicationCoroutineScope
 import app.tivi.util.launchOrThrow
 import co.touchlab.kermit.Logger
+import dev.zacsweers.metro.Inject
 import kotlin.time.Duration.Companion.hours
 import kotlinx.cinterop.ExperimentalForeignApi
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.runBlocking
 import kotlinx.datetime.Clock
 import kotlinx.datetime.toNSDate
-import me.tatarka.inject.annotations.Inject
 import platform.BackgroundTasks.BGAppRefreshTaskRequest
 import platform.BackgroundTasks.BGProcessingTaskRequest
 import platform.BackgroundTasks.BGTask

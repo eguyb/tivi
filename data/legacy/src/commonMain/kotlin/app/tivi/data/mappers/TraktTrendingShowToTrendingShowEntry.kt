@@ -5,7 +5,7 @@ package app.tivi.data.mappers
 
 import app.moviebase.trakt.model.TraktTrendingShow
 import app.tivi.data.models.TrendingShowEntry
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TraktTrendingShowToTrendingShowEntry : Mapper<TraktTrendingShow, TrendingShowEntry> {

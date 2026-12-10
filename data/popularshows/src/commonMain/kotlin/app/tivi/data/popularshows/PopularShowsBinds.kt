@@ -3,7 +3,7 @@
 
 package app.tivi.data.popularshows
 
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 
 interface PopularShowsBinds {
   @Provides

@@ -6,7 +6,7 @@ package app.tivi.data.licenses
 import app.tivi.data.licenses.fetcher.IosLicensesFetcherImpl
 import app.tivi.data.licenses.fetcher.LicensesFetcher
 import app.tivi.inject.ApplicationScope
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 
 actual interface LicenseDataPlatformComponent {
 

@@ -8,7 +8,7 @@ import app.moviebase.tmdb.model.AppendResponse
 import app.tivi.data.mappers.TmdbShowDetailToShowImages
 import app.tivi.data.models.ShowTmdbImage
 import app.tivi.data.models.TiviShow
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TmdbShowImagesDataSource(

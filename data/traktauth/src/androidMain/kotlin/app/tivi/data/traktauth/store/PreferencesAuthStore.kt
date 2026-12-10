@@ -7,8 +7,8 @@ import android.content.SharedPreferences
 import androidx.core.content.edit
 import app.tivi.data.traktauth.AppAuthAuthStateWrapper
 import app.tivi.data.traktauth.AuthState
-import me.tatarka.inject.annotations.Inject
-import me.tatarka.inject.annotations.Qualifier
+import dev.zacsweers.metro.Inject
+import dev.zacsweers.metro.Qualifier
 
 @Qualifier
 annotation class AuthSharedPreferences

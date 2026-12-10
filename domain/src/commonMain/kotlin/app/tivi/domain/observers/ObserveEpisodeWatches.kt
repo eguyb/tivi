@@ -6,8 +6,8 @@ package app.tivi.domain.observers
 import app.tivi.data.episodes.SeasonsEpisodesRepository
 import app.tivi.data.models.EpisodeWatchEntry
 import app.tivi.domain.SubjectInteractor
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.flow.Flow
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class ObserveEpisodeWatches(

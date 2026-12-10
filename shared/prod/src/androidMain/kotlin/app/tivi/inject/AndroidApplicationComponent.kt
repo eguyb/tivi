@@ -5,11 +5,10 @@ package app.tivi.inject
 
 import android.app.Application
 import dev.zacsweers.metro.DependencyGraph
-import me.tatarka.inject.annotations.Component
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 import okhttp3.Interceptor
 
-@Component
+@DependencyGraph
 @ApplicationScope
 abstract class AndroidApplicationComponent :
   SharedApplicationComponent,
@@ -20,7 +19,7 @@ abstract class AndroidApplicationComponent :
 
   @DependencyGraph.Factory
   fun interface Factory {
-    fun create(@dev.zacsweers.metro.Provides application: Application): AndroidApplicationComponent
+    fun create(@Provides application: Application): AndroidApplicationComponent
   }
 
   /**

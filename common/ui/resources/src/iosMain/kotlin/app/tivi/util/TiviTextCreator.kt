@@ -8,6 +8,7 @@ import app.tivi.common.ui.resources.airs_text
 import app.tivi.common.ui.resources.getStringBlocking
 import app.tivi.data.models.TiviShow
 import app.tivi.inject.ActivityScope
+import dev.zacsweers.metro.Inject
 import kotlinx.cinterop.ExperimentalForeignApi
 import kotlinx.cinterop.convert
 import kotlinx.datetime.DayOfWeek
@@ -15,7 +16,6 @@ import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toKotlinInstant
 import kotlinx.datetime.toLocalDateTime
 import kotlinx.datetime.toNSTimeZone
-import me.tatarka.inject.annotations.Inject
 import platform.Foundation.NSCalendarMatchNextTime
 import platform.Foundation.NSDate
 import platform.Foundation.NSDateComponents

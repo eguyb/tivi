@@ -8,11 +8,11 @@ import app.tivi.data.episodes.SeasonsEpisodesRepository
 import app.tivi.data.models.Season
 import app.tivi.domain.SubjectInteractor
 import app.tivi.settings.TiviPreferences
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.map
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class ObserveShowSeasonsEpisodesWatches(

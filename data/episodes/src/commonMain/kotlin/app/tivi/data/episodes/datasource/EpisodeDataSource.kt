@@ -10,7 +10,7 @@ import app.tivi.data.mappers.ShowIdToTraktOrImdbIdMapper
 import app.tivi.data.mappers.TmdbEpisodeDetailToEpisode
 import app.tivi.data.mappers.TraktEpisodeToEpisode
 import app.tivi.data.models.Episode
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 interface EpisodeDataSource {
   suspend fun getEpisode(showId: Long, seasonNumber: Int, episodeNumber: Int): Episode

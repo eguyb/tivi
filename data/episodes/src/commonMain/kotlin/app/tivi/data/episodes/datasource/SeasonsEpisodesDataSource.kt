@@ -14,7 +14,7 @@ import app.tivi.data.mappers.TraktSeasonToSeasonWithEpisodes
 import app.tivi.data.mappers.map
 import app.tivi.data.models.Episode
 import app.tivi.data.models.Season
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 interface SeasonsEpisodesDataSource {
   suspend fun getSeason(showId: Long, seasonNumber: Int): Season?

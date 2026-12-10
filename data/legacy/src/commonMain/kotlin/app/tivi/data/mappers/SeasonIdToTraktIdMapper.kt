@@ -4,7 +4,7 @@
 package app.tivi.data.mappers
 
 import app.tivi.data.daos.SeasonsDao
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class SeasonIdToTraktIdMapper(

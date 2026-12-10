@@ -8,8 +8,8 @@ import app.tivi.domain.Interactor
 import app.tivi.domain.UserInitiatedParams
 import app.tivi.domain.interactors.UpdateUserDetails.Params
 import app.tivi.util.AppCoroutineDispatchers
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.withContext
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class UpdateUserDetails(

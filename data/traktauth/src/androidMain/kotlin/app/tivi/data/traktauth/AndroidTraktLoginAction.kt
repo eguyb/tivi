@@ -11,9 +11,9 @@ import androidx.activity.ComponentActivity
 import androidx.activity.result.ActivityResultLauncher
 import app.tivi.inject.ApplicationScope
 import co.touchlab.kermit.Logger
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.channels.trySendBlocking
-import me.tatarka.inject.annotations.Inject
 import net.openid.appauth.AuthState as AppAuthAuthState
 import net.openid.appauth.AuthorizationService
 import net.openid.appauth.ClientAuthentication

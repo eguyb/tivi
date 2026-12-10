@@ -10,6 +10,7 @@ import app.tivi.domain.invoke
 import app.tivi.domain.observers.ObserveTraktAuthState
 import app.tivi.util.cancellableRunCatching
 import app.tivi.util.launchOrThrow
+import dev.zacsweers.metro.Assisted
 import dev.zacsweers.metro.AssistedFactory
 import dev.zacsweers.metro.AssistedInject
 import io.ktor.client.plugins.ResponseException
@@ -20,7 +21,6 @@ import kotlinx.coroutines.FlowPreview
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.debounce
 import kotlinx.coroutines.flow.filter
-import me.tatarka.inject.annotations.Assisted
 
 @OptIn(FlowPreview::class)
 @AssistedInject

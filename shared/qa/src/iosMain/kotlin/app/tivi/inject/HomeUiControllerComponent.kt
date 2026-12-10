@@ -5,7 +5,7 @@ package app.tivi.inject
 
 import app.tivi.home.TiviUiViewController
 import dev.zacsweers.metro.GraphExtension
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 import platform.UIKit.UIViewController
 
 @ActivityScope

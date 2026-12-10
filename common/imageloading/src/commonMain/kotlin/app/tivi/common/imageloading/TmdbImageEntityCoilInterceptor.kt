@@ -10,7 +10,7 @@ import app.tivi.util.SaveData
 import coil3.intercept.Interceptor
 import coil3.request.ImageResult
 import coil3.size.pxOrElse
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TmdbImageEntityCoilInterceptor(

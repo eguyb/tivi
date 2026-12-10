@@ -16,11 +16,11 @@ import com.eygraber.uri.Uri
 import com.slack.circuit.runtime.Navigator
 import com.slack.circuit.runtime.resetRoot
 import com.slack.circuit.runtime.screen.Screen
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.channels.BufferOverflow
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.asSharedFlow
-import me.tatarka.inject.annotations.Inject
 
 @ApplicationScope
 @Inject

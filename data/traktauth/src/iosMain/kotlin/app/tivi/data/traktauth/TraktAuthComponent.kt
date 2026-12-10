@@ -5,7 +5,7 @@ package app.tivi.data.traktauth
 
 import app.tivi.data.traktauth.store.AuthStore
 import app.tivi.inject.ApplicationScope
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 
 actual interface TraktAuthComponent {
   @ApplicationScope

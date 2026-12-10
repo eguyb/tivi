@@ -18,12 +18,12 @@ import app.tivi.domain.UserInitiatedParams
 import app.tivi.util.AppCoroutineDispatchers
 import app.tivi.util.parallelForEach
 import co.touchlab.kermit.Logger
+import dev.zacsweers.metro.Inject
 import kotlin.time.Duration.Companion.hours
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.async
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.withContext
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class UpdateLibraryShows(

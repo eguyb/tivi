@@ -6,10 +6,10 @@ package app.tivi.inject
 import app.tivi.app.ApplicationInfo
 import app.tivi.app.Flavor
 import app.tivi.app.Platform
+import dev.zacsweers.metro.Provides
 import java.io.File
 import java.util.concurrent.TimeUnit
 import java.util.prefs.Preferences
-import me.tatarka.inject.annotations.Provides
 import okhttp3.ConnectionPool
 import okhttp3.Dispatcher
 import okhttp3.OkHttpClient

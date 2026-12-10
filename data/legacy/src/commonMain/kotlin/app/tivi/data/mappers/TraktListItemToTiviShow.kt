@@ -5,7 +5,7 @@ package app.tivi.data.mappers
 
 import app.moviebase.trakt.model.TraktUserListItem
 import app.tivi.data.models.TiviShow
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TraktListItemToTiviShow(

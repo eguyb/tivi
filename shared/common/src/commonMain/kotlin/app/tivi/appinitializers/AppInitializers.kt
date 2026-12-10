@@ -4,7 +4,7 @@
 package app.tivi.appinitializers
 
 import app.tivi.core.perf.Tracer
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class AppInitializers(

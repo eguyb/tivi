@@ -5,10 +5,10 @@ package app.tivi.tmdb
 
 import app.moviebase.tmdb.Tmdb3
 import app.tivi.inject.ApplicationScope
+import dev.zacsweers.metro.Provides
 import io.ktor.client.engine.okhttp.OkHttp
 import io.ktor.client.plugins.HttpRequestRetry
 import io.ktor.http.HttpStatusCode
-import me.tatarka.inject.annotations.Provides
 import okhttp3.OkHttpClient
 
 actual interface TmdbPlatformComponent {

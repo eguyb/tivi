@@ -3,7 +3,7 @@
 
 package app.tivi.core.permissions
 
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 
 actual interface PermissionsPlatformComponent {
   @Provides

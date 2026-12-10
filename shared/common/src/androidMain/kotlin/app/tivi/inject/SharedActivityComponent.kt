@@ -5,8 +5,8 @@ package app.tivi.inject
 
 import android.app.Activity
 import androidx.core.os.ConfigurationCompat
+import dev.zacsweers.metro.Provides
 import java.util.Locale
-import me.tatarka.inject.annotations.Provides
 
 interface SharedActivityComponent {
   val activity: Activity

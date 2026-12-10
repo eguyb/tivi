@@ -4,7 +4,7 @@
 package app.tivi.data.showimages
 
 import app.tivi.inject.ApplicationScope
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 
 interface ShowImagesBinds {
   @ApplicationScope

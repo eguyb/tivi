@@ -4,7 +4,7 @@
 package app.tivi.util
 
 import app.tivi.settings.TiviPreferences
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 interface PowerController {
   suspend fun shouldSaveData(): SaveData

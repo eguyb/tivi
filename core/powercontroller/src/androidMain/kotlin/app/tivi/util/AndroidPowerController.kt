@@ -9,7 +9,7 @@ import android.net.ConnectivityManager
 import android.os.PowerManager
 import androidx.core.content.getSystemService
 import app.tivi.settings.TiviPreferences
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class AndroidPowerController(

@@ -15,8 +15,6 @@ kotlin {
         api(projects.core.preferences)
         api(libs.kotlinx.datetime)
         api(libs.kermit.kermit)
-
-        implementation(libs.kotlininject.runtime)
       }
     }
 

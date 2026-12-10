@@ -17,8 +17,6 @@ kotlin {
         implementation(projects.data.db)
 
         api(libs.store)
-
-        implementation(libs.kotlininject.runtime)
       }
     }
   }

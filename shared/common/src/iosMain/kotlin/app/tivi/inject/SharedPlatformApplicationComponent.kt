@@ -5,9 +5,9 @@ package app.tivi.inject
 
 import app.tivi.app.ApplicationInfo
 import app.tivi.app.Flavor
+import dev.zacsweers.metro.Provides
 import kotlin.experimental.ExperimentalNativeApi
 import kotlinx.cinterop.ExperimentalForeignApi
-import me.tatarka.inject.annotations.Provides
 import platform.Foundation.NSBundle
 import platform.Foundation.NSCachesDirectory
 import platform.Foundation.NSFileManager

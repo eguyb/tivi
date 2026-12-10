@@ -32,8 +32,6 @@ kotlin {
         implementation(libs.ktor.client.core)
 
         api(libs.kotlin.coroutines.core)
-
-        api(libs.kotlininject.runtime)
       }
     }
 

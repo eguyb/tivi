@@ -19,8 +19,8 @@ import app.tivi.data.paging.QueryPagingSource
 import app.tivi.data.sqlValue
 import app.tivi.data.views.ShowsWatchStats
 import app.tivi.util.AppCoroutineDispatchers
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.flow.Flow
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class SqlDelightWatchedShowsDao(

@@ -19,7 +19,6 @@ kotlin {
     androidMain {
       dependencies {
         implementation(libs.google.firebase.analytics)
-        implementation(libs.kotlininject.runtime)
       }
     }
   }

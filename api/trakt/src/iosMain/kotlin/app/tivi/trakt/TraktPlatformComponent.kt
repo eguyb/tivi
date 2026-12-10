@@ -7,8 +7,8 @@ import app.tivi.app.ApplicationInfo
 import app.tivi.data.traktauth.TraktAuthRepository
 import app.tivi.data.traktauth.TraktOAuthInfo
 import app.tivi.inject.ApplicationScope
+import dev.zacsweers.metro.Provides
 import io.ktor.client.engine.darwin.Darwin
-import me.tatarka.inject.annotations.Provides
 
 actual interface TraktPlatformComponent {
   @ApplicationScope

@@ -12,8 +12,8 @@ import app.tivi.data.traktauth.store.AuthSharedPreferences
 import app.tivi.data.traktauth.store.AuthStore
 import app.tivi.data.traktauth.store.TiviAuthStore
 import app.tivi.inject.ApplicationScope
-import me.tatarka.inject.annotations.IntoSet
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.IntoSet
+import dev.zacsweers.metro.Provides
 import net.openid.appauth.AuthorizationService
 import net.openid.appauth.AuthorizationServiceConfiguration
 import net.openid.appauth.ClientAuthentication

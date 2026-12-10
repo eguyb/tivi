@@ -15,7 +15,7 @@ import app.tivi.data.columnadaptors.PendingActionColumnAdapter
 import app.tivi.data.columnadaptors.RequestColumnAdapter
 import app.tivi.data.columnadaptors.ShowStatusColumnAdapter
 import app.tivi.data.columnadaptors.TimeZoneColumnAdapter
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class DatabaseFactory(

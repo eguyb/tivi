@@ -11,7 +11,7 @@ import app.tivi.data.mappers.TmdbShowToTiviShow
 import app.tivi.data.mappers.pairMapperOf
 import app.tivi.data.models.RelatedShowEntry
 import app.tivi.data.models.TiviShow
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TmdbRelatedShowsDataSourceImpl(

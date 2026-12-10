@@ -6,7 +6,7 @@ package app.tivi.data.daos
 import app.tivi.data.Database
 import app.tivi.data.models.LastRequest
 import app.tivi.data.models.Request
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class SqlDelightLastRequestDao(

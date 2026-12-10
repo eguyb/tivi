@@ -5,7 +5,7 @@ package app.tivi.data.mappers
 
 import app.moviebase.trakt.model.TraktHistoryItem
 import app.tivi.data.models.EpisodeWatchEntry
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TraktHistoryItemToEpisodeWatchEntry : Mapper<TraktHistoryItem, EpisodeWatchEntry> {

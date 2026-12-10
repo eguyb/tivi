@@ -5,10 +5,10 @@ package app.tivi.data.mappers
 
 import app.moviebase.trakt.model.TraktShow
 import app.tivi.data.models.TiviShow
+import dev.zacsweers.metro.Inject
 import kotlinx.datetime.DayOfWeek
 import kotlinx.datetime.LocalTime
 import kotlinx.datetime.TimeZone
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class TraktShowToTiviShow(

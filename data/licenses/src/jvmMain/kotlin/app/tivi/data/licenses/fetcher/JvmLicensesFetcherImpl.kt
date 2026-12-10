@@ -4,7 +4,7 @@
 package app.tivi.data.licenses.fetcher
 
 import app.tivi.data.licenses.LicenseItem
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class JvmLicensesFetcherImpl : LicensesFetcher {

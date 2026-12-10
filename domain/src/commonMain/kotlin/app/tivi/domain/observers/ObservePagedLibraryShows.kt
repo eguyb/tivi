@@ -10,8 +10,8 @@ import app.tivi.data.compoundmodels.LibraryShow
 import app.tivi.data.daos.LibraryShowsDao
 import app.tivi.data.models.SortOption
 import app.tivi.domain.PagingInteractor
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.flow.Flow
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class ObservePagedLibraryShows(

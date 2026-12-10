@@ -9,7 +9,7 @@ import app.tivi.data.mappers.TraktBaseShowToWatchedShowEntry
 import app.tivi.data.mappers.map
 import app.tivi.data.models.TiviShow
 import app.tivi.data.models.WatchedShowEntry
-import me.tatarka.inject.annotations.Inject
+import dev.zacsweers.metro.Inject
 
 @Inject
 class TraktWatchedShowsDataSource(

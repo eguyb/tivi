@@ -4,8 +4,8 @@
 package app.tivi.data.relatedshows
 
 import app.tivi.inject.ApplicationScope
-import me.tatarka.inject.annotations.Provides
-import me.tatarka.inject.annotations.Qualifier
+import dev.zacsweers.metro.Provides
+import dev.zacsweers.metro.Qualifier
 
 interface RelatedShowsBinds {
   @TmdbRelatedShowsDataSource

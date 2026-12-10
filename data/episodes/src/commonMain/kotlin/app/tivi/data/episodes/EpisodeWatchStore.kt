@@ -8,8 +8,8 @@ import app.tivi.data.db.DatabaseTransactionRunner
 import app.tivi.data.models.EpisodeWatchEntry
 import app.tivi.data.models.PendingAction
 import app.tivi.data.util.syncerForEntity
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.flow.Flow
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class EpisodeWatchStore(

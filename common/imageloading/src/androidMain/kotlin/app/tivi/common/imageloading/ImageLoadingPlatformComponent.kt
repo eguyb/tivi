@@ -5,7 +5,7 @@ package app.tivi.common.imageloading
 
 import android.app.Application
 import coil3.PlatformContext
-import me.tatarka.inject.annotations.Provides
+import dev.zacsweers.metro.Provides
 import okio.FileSystem
 
 actual interface ImageLoadingPlatformComponent {

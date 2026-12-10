@@ -11,8 +11,8 @@ import app.tivi.domain.Interactor
 import app.tivi.domain.UserInitiatedParams
 import app.tivi.util.AppCoroutineDispatchers
 import app.tivi.util.parallelForEach
+import dev.zacsweers.metro.Inject
 import kotlinx.coroutines.withContext
-import me.tatarka.inject.annotations.Inject
 
 @Inject
 class UpdateAnticipatedShows(

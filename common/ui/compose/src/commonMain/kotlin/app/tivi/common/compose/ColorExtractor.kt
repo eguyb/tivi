@@ -20,10 +20,10 @@ import coil3.size.SizeResolver
 import com.materialkolor.DynamicMaterialTheme
 import com.materialkolor.PaletteStyle
 import com.materialkolor.ktx.themeColors
+import dev.zacsweers.metro.Inject
 import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
 import kotlinx.coroutines.suspendCancellableCoroutine
-import me.tatarka.inject.annotations.Inject
 
 @OptIn(ExperimentalCoilApi::class)
 @Inject

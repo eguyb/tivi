@@ -6,6 +6,7 @@ package app.tivi.core.notifications
 import app.tivi.data.models.Notification
 import app.tivi.data.models.NotificationChannel
 import co.touchlab.kermit.Logger
+import dev.zacsweers.metro.Inject
 import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
 import kotlin.coroutines.suspendCoroutine
@@ -14,7 +15,6 @@ import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toKotlinInstant
 import kotlinx.datetime.toLocalDateTime
 import kotlinx.datetime.toNSDateComponents
-import me.tatarka.inject.annotations.Inject
 import platform.UserNotifications.UNCalendarNotificationTrigger
 import platform.UserNotifications.UNMutableNotificationContent
 import platform.UserNotifications.UNNotificationRequest

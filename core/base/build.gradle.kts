@@ -11,7 +11,6 @@ kotlin {
     commonMain {
       dependencies {
         api(libs.kotlin.coroutines.core)
-        api(libs.kotlininject.runtime)
         api(libs.kermit.kermit)
       }
     }

@@ -19,8 +19,8 @@ import app.tivi.data.mappers.map
 import app.tivi.data.mappers.pairMapperOf
 import app.tivi.data.models.Episode
 import app.tivi.data.models.EpisodeWatchEntry
+import dev.zacsweers.metro.Inject
 import kotlinx.datetime.Instant
-import me.tatarka.inject.annotations.Inject
 
 interface EpisodeWatchesDataSource {
 

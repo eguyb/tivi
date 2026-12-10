@@ -6,8 +6,8 @@ package app.tivi.data
 import app.cash.sqldelight.db.SqlDriver
 import app.cash.sqldelight.driver.jdbc.sqlite.JdbcSqliteDriver
 import app.tivi.inject.ApplicationScope
+import dev.zacsweers.metro.Provides
 import java.io.File
-import me.tatarka.inject.annotations.Provides
 
 actual interface SqlDelightDatabasePlatformComponent {
   @Provides
