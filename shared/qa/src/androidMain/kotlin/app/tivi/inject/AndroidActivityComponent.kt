@@ -12,6 +12,8 @@ import dev.zacsweers.metro.Provides
 abstract class AndroidActivityComponent :
   SharedActivityComponent,
   QaUiComponent {
+  abstract val applicationComponent: AndroidApplicationComponent
+
   @GraphExtension.Factory
   fun interface Factory {
     fun create(@Provides activity: Activity): AndroidActivityComponent

@@ -11,6 +11,8 @@ import platform.UIKit.UIViewController
 @ActivityScope
 @GraphExtension
 abstract class HomeUiControllerComponent : QaUiComponent {
+  abstract val applicationComponent: IosApplicationComponent
+
   @GraphExtension.Factory
   fun interface Factory {
     fun create(): HomeUiControllerComponent

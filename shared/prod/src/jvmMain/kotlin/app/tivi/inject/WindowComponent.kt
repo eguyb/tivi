@@ -8,6 +8,8 @@ import dev.zacsweers.metro.GraphExtension
 @ActivityScope
 @GraphExtension
 abstract class WindowComponent : ProdUiComponent {
+  abstract val applicationComponent: DesktopApplicationComponent
+
   @GraphExtension.Factory
   fun interface Factory {
     fun create(): WindowComponent
