@@ -30,10 +30,6 @@ kotlin {
         api(libs.androidx.activity.activity)
       }
     }
-
-    iosMain {
-      dependsOn(mokoImplMain)
-    }
   }
 }
 
